@@ -1,6 +1,11 @@
 # STATE — CasosAgentes (casosagentes.es)
 Actualizado: 2026-10-28 22:50 Europe/Madrid
 
+## 2026-11-29 · Codex — IndexNow para Bing y buscadores compatibles
+- En curso (Codex): rama `codex/indexnow` desde `origin/main` `2effc01`; notificación gratuita tras cada despliegue, con clave pública en el dominio, sin cambiar diseño ni desplegar.
+- Completado (Codex): clave pública de IndexNow servida desde la raíz, script `scripts/notificar-indexnow.mjs` que lee el sitemap generado, descarta dominios ajenos y duplicados, y notificación automática tras un push correcto a `gh-pages`. Un fallo externo solo deja aviso y no invalida el despliegue ya realizado.
+- Pruebas: 4/4 del script OK; validador 62 casos, 0 errores y 0 avisos; build 192 páginas; `check-links` 12.079 enlaces internos, 62 anclas y 0 rotos; simulación IndexNow 102 URLs; clave incluida correctamente en `dist`. Sin llamada real a IndexNow, merge ni despliegue.
+
 ## 2026-10-28 · Claude — LEER ANTES DE LA PRÓXIMA RUTINA
 - Nuevo acuerdo de trabajo entre el bot de Grok, Claude y Alex: **EDITORIAL.md** (reglas de publicación, reparto de tareas, cómo no pisarnos). Manda sobre instrucciones anteriores.
 - Datos corregidos (commit 9793244): herramienta principal de HealthMate (4), Kokuai (2) y FaceStylist ahora es el producto, no WhatsApp; Motomeit y Lemme's pasan a `agente-ia-a-medida`; prompts de HealthMate diferenciados por clínica; prompt de Christina Puder alineado con la búsqueda de ofertas.
