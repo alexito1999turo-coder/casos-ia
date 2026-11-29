@@ -8,7 +8,9 @@
     "prebuild": "node scripts/validar-casos.mjs",
     "build": "astro build",
     "build:preview": "PREVIEW=1 astro build",
-    "dev": "astro dev"
+    "dev": "astro dev",
+    "indexnow": "node scripts/enviar-indexnow.mjs",
+    "test:indexnow": "node --test scripts/enviar-indexnow.test.mjs"
   },
   "keywords": [],
   "author": "",
