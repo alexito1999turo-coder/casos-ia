@@ -230,7 +230,7 @@
     "titulo": "Fresneda Fisioterapia (Siero): Ana agenda citas y recordatorios por WhatsApp",
     "resumen": "Clínica de La Fresneda (Siero, Asturias) con 5 fisioterapeutas usa Ana (asistente IA BCL) en WhatsApp Business + OpenAI + Google Calendar: reserva/cambia/anula citas, recordatorios, fichas de alta y uso interno por los fisios; servidor en la UE.",
     "resultado": "21-24 sep 2026: 57 personas atendidas, 39 citas reservadas (18 por pacientes / 21 por el equipo), 6 anulaciones, 115 recordatorios, 14 derivaciones a secretaría, 24 altas de ficha; mediana ~43 s de respuesta; 4 semanas del contrato a pacientes (según BCL IA).",
-    "resultadoNota": null,
+    "resultadoNota": "El desglose anterior corresponde a los primeros cuatro días. En la fuente consultada el 30/11/2026, BCL IA añade más de 170 citas dadas o cambiadas entre el 13 de octubre y el 11 de noviembre. Son periodos y operaciones distintos; no deben sumarse ni interpretarse como pacientes nuevos.",
     "sector": "salud",
     "tarea": "atencion-cliente",
     "herramienta": "Ana (BCL IA) + WhatsApp Business + OpenAI + Google Calendar / Sheets / Drive",
@@ -247,7 +247,11 @@
       "chatgpt",
       "google-workspace"
     ],
-    "tituloSeo": "Fresneda Fisioterapia: citas por WhatsApp con IA"
+    "tituloSeo": "Fresneda Fisioterapia: citas por WhatsApp con IA",
+    "esParaTi": "Para una clínica que gestiona citas por WhatsApp y necesita coordinar los mensajes de pacientes y del equipo con su agenda. La fuente describe derivación a personas y confirmación antes de escribir en agenda o ficha.",
+    "primerPaso": "Prueba propuesta por CasosAgentes: prepara diez mensajes ficticios en un calendario de prueba: pedir cita, cambiarla, cancelarla, preguntar un precio y plantear una duda que deba pasar a una persona. Comprueba que respeta los huecos y pide confirmación antes de modificar la agenda. Registra cada error antes de atender a pacientes reales.",
+    "descripcionSeo": "Fresneda Fisioterapia usa Ana para citas y recordatorios por WhatsApp. Actividad publicada por BCL IA, límites del dato y prueba con agenda ficticia.",
+    "revisado": "2026-11-30"
   },
   {
     "slug": "de-la-tejera-abogados-chatbot-onboarding",
@@ -753,12 +757,12 @@
     "titulo": "Hatillo (Madrid): un asistente de IA archiva las facturas y prepara pedidos y posts",
     "resumen": "Hamburguesería de Las Rosas. Un consultor instaló a «Claudia» en el ordenador del dueño, Miguel: redacta pedidos a proveedores, posts y respuestas a reseñas que él aprueba; otro asistente atiende en Telegram y las facturas de proveedores se archivan solas para el gestor.",
     "resultado": "6–8 h semanales devueltas al dueño; más de 340 mensajes preparados en 10 semanas.",
-    "resultadoNota": "Cifras del consultor; mantenimiento desde 100 €/mes.",
+    "resultadoNota": "Estimación del consultor para el conjunto de tareas del asistente, no solo el archivo de facturas. La fuente no aporta una auditoría independiente. El mantenimiento parte de 100 €/mes; instalación y formación se presupuestan aparte.",
     "sector": "hosteleria",
     "tarea": "facturacion",
     "herramienta": "Asistente IA a medida + automatización de correo + Telegram",
     "prompt": "Prompt sugerido: «Lee las facturas del correo, identifica el proveedor, renómbralas y guárdalas en la carpeta del gestor; avisa si un PDF no se puede leer.»",
-    "adaptacion": "Archivo ordenado para el gestor y Verifactu; aprobación humana antes de enviar nada.",
+    "adaptacion": "Acordar con la gestoría el archivo y la conservación de documentos, revisar accesos al correo y mantener aprobación humana antes de enviar mensajes. El archivo automático de facturas no acredita por sí solo cumplimiento de las obligaciones de facturación.",
     "fuente": "hsmart.dev (portfolio)",
     "fuenteUrl": "https://hsmart.dev/en/portfolio/ai-employee-restaurant-madrid",
     "fuenteTipo": "proveedor",
@@ -768,7 +772,11 @@
     "herramientas": [
       "agente-ia-a-medida"
     ],
-    "tituloSeo": "Hatillo (Madrid): un asistente IA archiva las facturas"
+    "tituloSeo": "Hatillo (Madrid): un asistente IA archiva las facturas",
+    "esParaTi": "Para un negocio que recibe facturas de proveedores por correo y las ordena para su gestoría. También ilustra cómo preparar borradores de pedidos manteniendo la aprobación del responsable.",
+    "primerPaso": "Prueba propuesta por CasosAgentes: reúne cinco facturas de ejemplo anonimizadas en una carpeta de prueba. Define con tu gestoría el nombre de archivo y las carpetas; comprueba proveedor, fecha y duplicados. Incluye un documento ilegible para verificar que se marque para revisión. Revisa el resultado antes de conectar el correo real.",
+    "descripcionSeo": "Hatillo, hamburguesería de Madrid: archivo de facturas por proveedor y borradores de pedidos con aprobación humana. Caso del consultor y prueba inicial.",
+    "revisado": "2026-11-30"
   },
   {
     "slug": "hotel-torre-del-marques-concierge-ia",
@@ -1060,7 +1068,7 @@
       "chatgpt",
       "lovable"
     ],
-    "prompt": "Prompt sugerido: «Te adjunto la foto de un albarán de proveedor. Extrae en una tabla: fecha, proveedor, referencia, descripción, cantidad, precio unitario e importe, lista para pegar en mi hoja de stock.»",
+    "prompt": "Prompt sugerido por CasosAgentes: Te adjunto una copia anonimizada de un albarán de proveedor. Extrae fecha, proveedor, referencia, descripción, cantidad, unidad, precio unitario e importe en una tabla. Conserva el formato de referencias y separa los campos que no se lean como «REVISAR»; no inventes valores. Señala líneas que parezcan duplicadas. No actualices ningún archivo ni stock. Devuelve la tabla y una lista de dudas para que yo la compare con el original.",
     "adaptacion": "Revisar siempre las cifras extraídas antes de actualizar stock o contabilidad. La fuente no da el nombre comercial de la tienda; ciudad según 'emprendedora cacereña' (puede referirse a la provincia). Fuente: programa público Espacios Digitalex.",
     "fuente": "Espacios Digitalex (Junta de Extremadura)",
     "fuenteUrl": "https://www.espaciosdigitalex.org/2026/04/16/espacios-digitalex-impulsa-la-digitalizacion-de-una-tienda-artesana-mediante-el-uso-de-inteligencia-artificial/",
@@ -1069,7 +1077,11 @@
     "ciudad": "Provincia de Cáceres",
     "publicado": "2026-10-23",
     "tituloSeo": "Artesana de Cáceres: ChatGPT para albaranes y stock",
-    "institucion": "Junta de Extremadura"
+    "institucion": "Junta de Extremadura",
+    "esParaTi": "Para una tienda que recibe albaranes y lleva sus existencias en hojas de cálculo. La idea es reducir la transcripción y revisar las filas antes de incorporarlas a la hoja habitual.",
+    "primerPaso": "Prueba propuesta por CasosAgentes: usa una copia anonimizada de un albarán y pide una tabla con referencia, descripción y cantidad. Compara cada fila con el original, marca lo ilegible y revisa unidades y duplicados. Guarda el resultado en una hoja de prueba antes de actualizar el stock real.",
+    "descripcionSeo": "Caso documentado por Espacios Digitalex: Yolanda Blanco usa ChatGPT para pasar albaranes a hojas de cálculo y organizar stock. Fuente y prueba revisable.",
+    "revisado": "2026-11-30"
   },
   {
     "slug": "merceria-sarabia-vigo-ia-webs-europa-traduccion",

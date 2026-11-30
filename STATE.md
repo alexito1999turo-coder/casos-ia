@@ -252,3 +252,9 @@ Actualizado: 2026-11-01 (Claude)
 - Validación: build 192 páginas, 12.119 enlaces internos, 62 anclas, cero rotos. HTML de portada y Barcelona comprobado; selección de relacionados cambia en las 62 fichas sin autorreferencias/duplicados. Navegador confirma sección por tarea y guías en portada; control de pestaña se interrumpe antes de comprobar navegación. Sin despliegue.
 
 - 2026-11-30 (Codex, OK explícito de Alex): integrado 3a890c9 en main y publicado. GitHub Pages run 46476603429 success. Build 192 páginas, 12.119 enlaces internos, cero rotos. Portada, Barcelona y ficha de albaranes públicas devuelven 200 y SHA256 idéntico al HTML compilado. IndexNow recibió las 68 URLs indexables afectadas (portada, ciudades y casos), HTTP 200; recepción no acredita indexación.
+
+## 2026-11-30 · Codex — utilidad de tres fichas
+- En curso: añadir encaje, prueba revisable y descripción SEO a albaranes, Hatillo y Fresneda, con fuentes primarias releídas. Cambios limitados a tres registros.
+- Preparado: solo tres registros modificados (Yolanda Blanco/albaranes, Hatillo y Fresneda). Añadidos esParaTi, primerPaso, descripcionSeo y revisado 2026-11-30; prompt de albarán con revisión de ilegibles/duplicados; alcance de las 6–8 h de Hatillo aclarado; actividad posterior de Fresneda separada de los primeros cuatro días. Pruebas propuestas marcadas como contenido de CasosAgentes, no procedimientos acreditados del negocio.
+- Fuentes primarias releídas el 30/11: Espacios Digitalex (16/04/2026), hsmart.dev/portfolio Hatillo y BCL IA/servicios/chatbot-whatsapp-clinicas-fisioterapia. El origen de BCL mantiene cifras iniciales y añade >170 citas dadas/cambiadas del 13/10 al 11/11: no se suman como pacientes. Sin precios nuevos de la oferta actual.
+- Validación: 192 páginas, 12.119 enlaces internos, 62 anclas, cero rotos; 11 pruebas existentes OK; diff-check OK. HTML de tres fichas comprueba secciones, ejemplos identificados y dateModified actualizado. Sin despliegue.
