@@ -15,5 +15,15 @@ const jsonld = [{"@context":"https://schema.org","@type":"WebSite","name":SITE.n
 <p class="stats">{casos.length} casos · Fuentes: blogs, prensa, LinkedIn y X en español · <a href={u("/feed.xml")}>RSS</a></p>
 <div class="ctas"><a class="btn" href={u("/newsletter")}>Recibe los casos nuevos</a><a class="btn ghost" href={u("/enviar-caso")}>Enviar un caso</a></div></section>
 <div class="strip"><span class="dot" aria-hidden="true"></span><strong>{nUlt} {nUlt===1?'caso nuevo':'casos nuevos'}</strong><span class="stats">en los últimos 7 días</span><a href={u("/nuevos")} style="margin-left:auto">Ver los nuevos →</a></div>
+<section aria-labelledby="por-tarea">
+<h2 id="por-tarea">Empieza por una tarea de tu negocio</h2>
+<p>Compara el caso con tu forma de trabajar y consulta su fuente antes de probar la idea.</p>
+<ul>
+<li><a href={u('/casos/yolanda-blanco-artesana-caceres-chatgpt-albaranes-stock/')}>Pasar albaranes a hojas de cálculo y organizar el stock</a>: el caso de una artesana de Cáceres, documentado por Espacios Digitalex.</li>
+<li><a href={u('/casos/hatillo-madrid-empleado-ia-facturas/')}>Archivar facturas y preparar pedidos a proveedores</a>: el caso Hatillo, publicado por su consultor, con revisión del dueño antes de enviar los mensajes.</li>
+<li><a href={u('/casos/fresneda-fisioterapia-ana-whatsapp/')}>Gestionar citas por WhatsApp en una clínica</a>: el caso de La Fresneda, con uso por pacientes y por el equipo.</li>
+</ul>
+<p>Para comparar varias soluciones: <a href={u('/guias/comercio/')}>IA en tiendas y comercio</a> · <a href={u('/guias/salud/')}>IA en clínicas y salud</a>.</p>
+</section>
 <Buscador orden={orden} nRes={nRes} />
 </Base>

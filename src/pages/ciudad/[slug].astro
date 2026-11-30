@@ -1,6 +1,10 @@
 ---
-import Landing from '../../components/Landing.astro'; import casos from '../../data/casos.json'; import { ciudadSlug, ciudadNombre } from '../../data/meta.js';
+import Landing from '../../components/Landing.astro'; import casos from '../../data/casos.json'; import { ciudadSlug, ciudadNombre, SECTORES, u } from '../../data/meta.js';
 export function getStaticPaths(){ return [...new Set(casos.map(ciudadSlug).filter(Boolean))].map(k=>({params:{slug:k},props:{k,n:ciudadNombre(k)}})); }
 const { k, n } = Astro.props; const cs = casos.filter(c=>ciudadSlug(c)===k);
+const sectores = [...new Set(cs.map(c=>c.sector))];
 ---
-<Landing titulo={`Casos de IA en negocios de ${n}`} h1={`Negocios de ${n} que ya usan agentes de IA`} intro={`Casos reales de autónomos y pymes de ${n} que han aplicado IA, con resultado, prompt y fuente.`} casos={cs} path={`/ciudad/${k}/`} />
+<Landing titulo={`Casos de IA en negocios de ${n}`} h1={`Negocios de ${n} que ya usan agentes de IA`} intro={`Casos reales de autónomos y pymes de ${n} que han aplicado IA, con resultado, prompt y fuente.`} casos={cs} path={`/ciudad/${k}/`}>
+<p>Explora qué tarea resolvió cada negocio de {n}, qué herramientas utilizó y quién publica el resultado. Cada ficha enlaza a su fuente y distingue las cifras de la fuente de los ejemplos redactados por CasosAgentes.</p>
+<p>Para comparar estos usos con otros negocios de España: {sectores.map((sector,i)=><>{i>0 && ' · '}<a href={u(`/sector/${sector}/`)}>{SECTORES[sector]}</a></>)}.</p>
+</Landing>
