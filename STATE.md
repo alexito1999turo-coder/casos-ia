@@ -263,3 +263,4 @@ Actualizado: 2026-11-01 (Claude)
 
 ## 2026-11-30 · Codex — metadescripciones de lanzamiento
 - En curso (Codex): rama `codex/seo-metadescripciones-lanzamiento` desde `084e639`. Aislar las dos metadescripciones de PR #16, mantener IndexNow de main, sin modificar diseño ni desplegar.
+- Preparado: metadescripción de Konestilochic (153 caracteres) y `/tarea/facturacion/` (154). Sin cambios en IndexNow, datos de resultados ni diseño. Comprobación estática: JSON válido, 62 casos y solo un registro modificado; el componente Landing ya admite `descripcion`. Pendiente ejecutar validador, build y check-links antes de abrir PR o desplegar.
