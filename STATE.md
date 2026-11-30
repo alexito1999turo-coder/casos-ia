@@ -243,3 +243,5 @@ Actualizado: 2026-11-01 (Claude)
 ## 2026-11-30 · Codex — visibilidad en buscadores e IA
 - En curso: rama codex/visibilidad-buscadores. Revisar rastreo y preparar entidad editorial coherente e IndexNow, sin prometer inclusión ni nuevas altas de terceros.
 - Preparado: Organization estable con metodología, dateModified revisado cuando existe, clave IndexNow y script con simulación por defecto/validación de dominio+sitemap+clave publicada. Build 192 páginas y 0 enlaces rotos. Simulación sin red y rechazo de URL ajena comprobados. Respuesta HTTP 200 con los cinco User-Agent probados (no acredita rastreo desde IP oficiales). Sin despliegue ni envío IndexNow; pendiente autorización concreta de publicación.
+
+- 2026-11-30 (Codex, OK explícito de Alex): b8a3c88 integrado en main y desplegado. GitHub Pages run 46425773299 completado con éxito. Clave pública IndexNow HTTP 200 y contenido exacto; entidad Organization verificada en HTML público. node scripts/indexnow.mjs --submit: 103 URLs, HTTP 202 (aceptadas para validación; no acredita indexación). Build 192 páginas, 12.086 enlaces internos, cero rotos.
