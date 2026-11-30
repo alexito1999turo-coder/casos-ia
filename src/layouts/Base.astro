@@ -10,7 +10,8 @@ const full = rawTitle ?? (title ? (`${title} | ${SITE.nombre}`.length <= 60 ? `$
 const desc = recorta(description, 155);
 const ogImage = `${SITE.url}/og.png`;
 const bc = crumbs && { "@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{name:'Inicio',href:'/'},...crumbs].map((c,i)=>({"@type":"ListItem","position":i+1,"name":c.name,...(c.href?{"item":`${SITE.url}${c.href}`}:{})})) };
-const lds = [ ...(jsonld ? (Array.isArray(jsonld)?jsonld:[jsonld]) : []), ...(bc?[bc]:[]) ];
+const organization = {"@context":"https://schema.org","@type":"Organization","@id":`${SITE.url}/#organization`,"name":SITE.nombre,"url":`${SITE.url}/`,"description":SITE.desc,"publishingPrinciples":`${SITE.url}/metodologia/`};
+const lds = [ organization, ...(jsonld ? (Array.isArray(jsonld)?jsonld:[jsonld]) : []), ...(bc?[bc]:[]) ];
 ---
 <!doctype html><html lang="es-ES" data-tema={TEMA}><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{full}</title><meta name="description" content={desc}><meta name="robots" content={robots}><link rel="canonical" href={canonical}><link rel="icon" href={u("/favicon.svg")} type="image/svg+xml"><link rel="icon" href={u("/favicon.ico")} sizes="32x32"><link rel="apple-touch-icon" href={u("/apple-touch-icon.png")}>
