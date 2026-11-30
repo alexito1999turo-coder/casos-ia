@@ -260,3 +260,6 @@ Actualizado: 2026-11-01 (Claude)
 - Validación: 192 páginas, 12.119 enlaces internos, 62 anclas, cero rotos; 11 pruebas existentes OK; diff-check OK. HTML de tres fichas comprueba secciones, ejemplos identificados y dateModified actualizado. Sin despliegue.
 
 - 2026-11-30 (Codex, OK explícito de Alex): d276b88 integrado y desplegado. GitHub Pages run 46506946660 success. Tres fichas públicas HTTP 200 y hash idéntico al HTML compilado; IndexNow recibió exclusivamente sus tres URLs (HTTP 200). Build 192 páginas, 12.119 enlaces internos y cero rotos. No acredita nueva indexación ni crecimiento de tráfico.
+
+## 2026-11-30 · Codex — metadescripciones de lanzamiento
+- En curso (Codex): rama `codex/seo-metadescripciones-lanzamiento` desde `084e639`. Aislar las dos metadescripciones de PR #16, mantener IndexNow de main, sin modificar diseño ni desplegar.
