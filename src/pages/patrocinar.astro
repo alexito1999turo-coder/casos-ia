@@ -1,7 +1,8 @@
 ---
 import { u } from '../data/meta.js'; import casos from '../data/casos.json';
 import Base from '../layouts/Base.astro'; import SponsorCard from '../components/SponsorCard.astro';
-import TallyForm from '../components/TallyForm.astro'; import { TALLY, formsOn } from '../data/config.mjs';
+import TallyForm from '../components/TallyForm.astro'; import { TALLY, formsOn, CONTACT_EMAIL } from '../data/config.mjs';
+const consulta = `mailto:${CONTACT_EMAIL}?subject=${encodeURIComponent('Piloto de patrocinio · CasosAgentes')}&body=${encodeURIComponent('Empresa y web:\nProducto y sector:\nObjetivo del piloto:\nPágina de destino:\nPresupuesto orientativo:\n')}`;
 const formatos=[
 ['Hueco en el listado','Tarjeta fija en la home y en «Nuevos», con el mismo formato que un caso y la etiqueta «Patrocinado».'],
 ['Patrocinio de sector','Tu tarjeta en la página de un sector (por ejemplo Hostelería o Inmobiliaria), marcada como «Patrocinado».'],
@@ -9,11 +10,13 @@ const formatos=[
 ['Caso patrocinado','Ficha de un cliente real e identificable, con fuente pública y la misma revisión que cualquier caso. Va marcada como «Patrocinado».']];
 ---
 <Base title="Patrocinar: plaza de fundador" description="Plaza de fundador para patrocinar CasosAgentes y llegar a autónomos y pymes de España que buscan casos reales de IA. Siempre marcado." crumbs={[{name:'Patrocinar'}]} jsonld={{"@context":"https://schema.org","@type":"WebPage","name":"Patrocinar","inLanguage":"es-ES"}}>
-<section class="hero"><span class="eyebrow">Patrocinio · Siempre marcado como «Patrocinado»</span><h1>Plaza de fundador</h1><p>Llega a autónomos, gestorías, clínicas, inmobiliarias y comercios de España en el momento en que buscan cómo aplicar IA a su negocio.</p>
+<section class="hero"><span class="eyebrow">Patrocinio · Siempre marcado como «Patrocinado»</span><h1>Tu producto, ante el negocio al que ayuda</h1><p>Llega a autónomos, gestorías, clínicas, inmobiliarias y comercios de España en el momento en que buscan cómo aplicar IA a su negocio.</p>
 <p class="stats">{casos.length} casos publicados · Sitio en lanzamiento: todavía no publicamos cifras de tráfico ni precios cerrados. Los publicaremos aquí cuando haya al menos un mes de datos medidos, con su fecha.</p></section>
+<div class="box"><h2>Un primer piloto de 30 días</h2><p>Empezamos con una única ubicación acordada y una página de destino de tu marca. Antes de contratar, recibirás por escrito el formato, la ubicación, las fechas, el precio y qué podemos medir.</p><ul><li>Identificación visible como «Patrocinado (Marca)».</li><li>Enlace de campaña con UTM, acordado contigo, para identificar las visitas en tu propia analítica.</li><li>Al cierre: fechas de publicación, URL y capturas de la ubicación. Visitas y clics solo si disponemos de medición verificada; cualquier dato no disponible se indica como tal.</li><li>Sin garantía de impresiones, contactos ni ventas. La renovación se decide con los resultados disponibles.</li></ul><p><a class="btn" href={consulta}>Consultar un piloto</a></p></div>
 <h2>Qué es la plaza de fundador</h2>
 <p>Para los primeros patrocinadores: el precio se acuerda con cada uno y se revisa al renovar, con datos reales de tráfico y de la newsletter delante. Sin cifras infladas ni promesas de audiencia.</p>
 <div class="grid planes">{formatos.map(([t,d])=><div class="card"><span class="splbl" style="align-self:flex-start">Patrocinado</span><h3>{t}</h3><p>{d}</p><span class="src">Precio: a convenir (plaza de fundador)</span></div>)}</div>
+<h2>Qué necesitamos para valorar el encaje</h2><p>Tu web, el negocio al que ayudas, el problema que resuelves, una demostración del producto y el objetivo de la campaña. Una propuesta comercial no supone la aceptación del patrocinio.</p><p>Las menciones en la newsletter se ofrecen solo cuando haya envíos y métricas comprobados. No vendemos contactos de lectores ni entregamos sus datos a patrocinadores.</p>
 <h2>Así se ve un hueco patrocinado</h2><div class="grid" style="max-width:420px"><SponsorCard /></div>
 <h2>Reglas que no se negocian</h2><ul>
 <li><strong>El patrocinador no toca el contenido.</strong> No decide qué casos entran, no cambia cifras ni textos y no puede pedir que se quite o se reordene un caso, propio o de la competencia. Solo puede pedir correcciones de hechos aportando una fuente.</li>
