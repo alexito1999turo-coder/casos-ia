@@ -7,6 +7,7 @@ const rel=casos.filter(x=>x.slug!==c.slug&&!x.patrocinado&&(x.tarea===c.tarea||x
 const jsonld = [{"@context":"https://schema.org","@type":"Article","headline":c.titulo,"description":c.resumen,"inLanguage":"es-ES","url":url,"isBasedOn":c.fuenteUrl,"citation":c.fuenteUrl,"publisher":{"@type":"Organization","name":SITE.nombre,"url":`${SITE.url}/`},"author":{"@type":"Organization","name":SITE.nombre},"datePublished":c.publicado,"dateModified":c.revisado || c.publicado,"image":`${SITE.url}/og.png`},
 {"@context":"https://schema.org","@type":"HowTo","name":`Cómo replicar: ${c.titulo}`,"tool":{"@type":"HowToTool","name":c.herramienta},"step":[{"@type":"HowToStep","name":"Copia el prompt","text":c.prompt},{"@type":"HowToStep","name":"Adáptalo a España","text":c.adaptacion}]}];
 import AffiliateLink from '../../components/AffiliateLink.astro';
+import NewsletterBox from '../../components/NewsletterBox.astro';
 ---
 <Base title={c.tituloSeo ?? c.titulo} rawTitle={c.tituloSeo && `${c.tituloSeo} | ${SITE.nombre}`.length <= 60 ? `${c.tituloSeo} | ${SITE.nombre}` : (c.tituloSeo ?? c.titulo)} description={c.descripcionSeo ?? c.resumen} jsonld={jsonld} ogType="article" published={c.publicado} crumbs={[{name:SECTORES[c.sector],href:`/sector/${c.sector}/`},{name:c.titulo}]}>
 <div class="ficha"><div class="body"><div class="meta"><span class="badge" style={`--c:${colorDe(herrMain(c))}`} aria-hidden="true">{iniciales(HERR[herrMain(c)])}</span>{herrMain(c)==='ia-generica' ? <span class="tag">{HERR[herrMain(c)]}</span> : <a class="tag" href={u(`/herramientas/${herrMain(c)}`)}>{HERR[herrMain(c)]}</a>}<a class="tag" href={u(`/sector/${c.sector}`)}>{SECTORES[c.sector]}</a><a class="tag" href={u(`/tarea/${c.tarea}`)}>{TAREAS[c.tarea]}</a>{c.ciudad && (ciudadSlug(c) ? <a class="tag" href={u(`/ciudad/${ciudadSlug(c)}`)}><span class="em" aria-hidden="true">📍</span>{c.ciudad}</a> : <span class="tag"><span class="em" aria-hidden="true">📍</span>{c.ciudad}</span>)}</div>
@@ -46,5 +47,6 @@ copyButton?.addEventListener('click', async () => {
 });
 </script>
 {serie.length > 0 && <><h2>Más casos de {c.empresa}</h2><ul>{serie.map(x=><li><a href={u(`/casos/${x.slug}`)}>{x.titulo}</a></li>)}</ul></>}
+<NewsletterBox />
 <h2>Casos relacionados</h2><Lista casos={rel} sponsorAt={2} />
 </Base>
