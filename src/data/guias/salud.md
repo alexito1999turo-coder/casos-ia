@@ -2,13 +2,15 @@
 titulo: "IA en salud: fisioterapia y clínicas dentales"
 descripcion: "Guía basada en los casos de clínicas, centros de fisioterapia y consultas dentales del directorio."
 sector: salud
-actualizado: "2026-11-01"
+actualizado: "2026-12-13"
 borrador: false
 ---
 
 ## Confirmaciones, recordatorios y recalls por WhatsApp
 
 [Clínicas Miravé](/casos/clinicas-mirave-confirmaciones-whatsapp/) (Barcelona, 27 gabinetes y 400 pacientes/día) envía confirmaciones por WhatsApp 48 horas antes de cada cita, con un semáforo en la agenda y encuestas tras la visita, y está activando un bot de IA para agendar. [Clínica Domènech](/casos/clinica-domenech-kokuai/) (Barcelona, 7 gabinetes) pasó de confirmar a mano por WhatsApp a recordatorios automáticos, encuestas que generan reseñas y un asistente de IA que gestiona recalls y agenda citas con Kokuai. [Clínica Dental Establiments](/casos/clinica-dental-establiments-palma-kokuai/) (Palma, 3 gabinetes) usa la misma herramienta para recordatorios y gestión de citas.
+
+Si tu problema concreto son las ausencias sin avisar, hemos reunido los casos que publican cifras en [reducir no-shows en clínicas con WhatsApp](/problemas/reducir-no-shows-clinicas-whatsapp/).
 
 ## Agenda y atención telefónica con un asistente de IA
 
