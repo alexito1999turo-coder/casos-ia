@@ -1,0 +1,39 @@
+---
+import Landing from '../../components/Landing.astro';
+import casos from '../../data/casos.json';
+import { u } from '../../data/meta.js';
+const slugs = ['clinica-dental-establiments-palma-kokuai', 'clinica-domenech-kokuai', 'clinicas-mirave-confirmaciones-whatsapp', 'fresneda-fisioterapia-ana-whatsapp'];
+const cs = slugs.map(s => casos.find(c => c.slug === s)).filter(Boolean);
+---
+<Landing titulo="Reducir no-shows en clínicas con WhatsApp: casos reales" h1="Reducir los no-shows en tu clínica con WhatsApp: 4 casos reales en España" intro="Confirmar citas a mano por WhatsApp consume horas de recepción y aun así quedan huecos sin avisar. Estas cuatro clínicas españolas automatizaron recordatorios y confirmaciones; una de ellas publica cuánto bajaron sus ausencias." descripcion="Una clínica de Palma bajó las ausencias del 10% al 3% con recordatorios por WhatsApp. Qué hicieron ella y otras 3 clínicas españolas, con cifras y fuente." casos={cs} path="/problemas/reducir-no-shows-clinicas-whatsapp/" casosTitulo="Los 4 casos" crumb={{ name: 'Salud', href: '/sector/salud/' }}>
+<h2>Lo que dicen los casos, sin maquillar</h2>
+<p>Solo una de las cuatro clínicas publica su tasa de ausencias antes y después: la <a href={u('/casos/clinica-dental-establiments-palma-kokuai/')}>Clínica Dental Establiments</a> (Palma, 3 gabinetes), que según el listado de casos de su proveedor, Kokuai, bajó las ausencias del 10 % al 3 % y libera más de 2 horas al día con recordatorios y gestión de citas por WhatsApp. Es una cifra del proveedor, no una medición independiente, y corresponde a esa clínica concreta: no es una promesa de lo que pasará en la tuya.</p>
+<p>Las otras tres no miden ausencias; miden el paso previo, que es donde se gana o se pierde el hueco: que el paciente confirme, cambie o anule con tiempo de rellenar la agenda. La <a href={u('/casos/clinica-domenech-kokuai/')}>Clínica Domènech</a> (Barcelona, 7 gabinetes y unos 150 pacientes diarios) pasó de confirmar a mano por WhatsApp a recordatorios automáticos con Kokuai y, según el proveedor, el 90 % de sus citas se confirman automáticamente. <a href={u('/casos/clinicas-mirave-confirmaciones-whatsapp/')}>Clínicas Miravé</a> (Barcelona, 27 gabinetes y 400 pacientes al día) envía la confirmación 48 horas antes, con un semáforo en la agenda para ver de un vistazo quién no ha respondido, y el proveedor le atribuye más de 30 horas semanales liberadas. Y <a href={u('/casos/fresneda-fisioterapia-ana-whatsapp/')}>Fresneda Fisioterapia</a> (Siero, Asturias) muestra la parte que la confirmación sola no resuelve: en sus primeros cuatro días con el asistente «Ana» en WhatsApp Business se enviaron 115 recordatorios y se gestionaron 6 anulaciones y cambios de cita, según BCL IA, con una mediana de respuesta de unos 43 segundos.</p>
+<h2>El patrón que se repite</h2>
+<p>Ninguna de las cuatro «puso un chatbot» y ya está. El patrón común es un circuito cerrado sobre la agenda real:</p>
+<ol>
+<li><strong>Recordatorio con antelación suficiente para reaccionar.</strong> Miravé confirma 48 horas antes; la plantilla que sugerimos en la ficha de Establiments usa 24 horas. Con menos margen, el hueco que se libera ya no se puede ofrecer a nadie.</li>
+<li><strong>Respuesta de un toque, no conversación abierta.</strong> Confirmar, cambiar o anular. Si el paciente no puede venir, se le ofrecen huecos alternativos concretos en el mismo mensaje, como en el prompt de ejemplo de Establiments.</li>
+<li><strong>Visibilidad para recepción.</strong> El semáforo de Miravé es la idea copiable aunque no uses su herramienta: la agenda debe mostrar quién confirmó, quién anuló y quién no ha contestado, para que una persona llame solo a los terceros.</li>
+<li><strong>Anulaciones tratadas como dato, no como fracaso.</strong> En Fresneda las anulaciones y cambios se gestionan dentro del mismo asistente que reserva; un paciente que anula por WhatsApp con antelación vale más que uno que confirma y no aparece.</li>
+<li><strong>Derivación a una persona.</strong> En los casos de fisioterapia el asistente no da consejo sanitario: deriva a secretaría. Un recordatorio que se convierte en consulta clínica sin supervisión es un problema, no una ventaja.</li>
+</ol>
+<h2>Plantillas para copiar (redactadas por CasosAgentes)</h2>
+<p>Confirmación, 48 o 24 horas antes:</p>
+<blockquote><p>Hola [nombre], soy el asistente virtual de [clínica]. Te recordamos tu cita del [día] a las [hora]. Responde SÍ para confirmar, o CAMBIAR si necesitas otro hueco y te ofrecemos alternativas.</p></blockquote>
+<p>Si no puede venir:</p>
+<blockquote><p>Sin problema. Tenemos hueco el [día/hora 1] o el [día/hora 2]. ¿Cuál te viene mejor? Si ninguno, te llamamos desde recepción para buscar otro.</p></blockquote>
+<p>Sin respuesta el día anterior (lo envía una persona, no el asistente):</p>
+<blockquote><p>Hola [nombre], te escribimos de [clínica] por tu cita de mañana a las [hora]. ¿Podrás venir? Si no, dínoslo y liberamos el hueco para otro paciente.</p></blockquote>
+<h2>Cuánto te cuesta un no-show: haz tu cuenta</h2>
+<p>No necesitas la cifra de otra clínica; necesitas la tuya. Multiplica tus citas semanales por tu porcentaje de ausencias y por el valor medio de una sesión: eso es lo que se evapora cada semana en huecos que ya no se pueden rellenar. Como referencia de escala, y solo como eso: en Establiments, pasar del 10 % al 3 % equivale a recuperar 7 de cada 100 citas que antes quedaban vacías sin aviso, según las cifras de su proveedor. Si tu tasa actual es del 4 %, tu margen de mejora es otro, y el primer paso no es contratar nada: es medirla durante un mes.</p>
+<h2>Antes de implantarlo en España</h2>
+<ul>
+<li>Los datos de salud son categoría especial del RGPD: exige contrato de encargado del tratamiento (DPA) al proveedor y mensajes mínimos, sin diagnóstico ni tratamiento en el WhatsApp.</li>
+<li>Desde agosto de 2026 el asistente debe identificarse como IA ante el paciente (AI Act), como ya recogen las fichas de Domènech y Establiments.</li>
+<li>WhatsApp Business API: plantillas aprobadas por Meta y consentimiento (opt-in) antes de escribir primero al paciente.</li>
+<li>No ofrezcas incentivos por reseñas tras la visita (normas de Google y protección de consumidores); Miravé y Domènech piden la reseña con encuesta posterior, sin incentivo.</li>
+<li>Que el asistente derive a una persona cualquier duda clínica, y que recepción pueda ver y retomar cualquier conversación.</li>
+</ul>
+<p>Esto es el resumen de un problema concreto. El panorama completo del sector está en la <a href={u('/guias/salud/')}>guía de IA en salud</a> y en los <a href={u('/sector/salud/')}>casos de salud</a>; las herramientas que aparecen en estos casos son <a href={u('/herramientas/kokuai/')}>Kokuai</a> y <a href={u('/herramientas/whatsapp-business/')}>WhatsApp Business</a>.</p>
+</Landing>
