@@ -260,3 +260,5 @@ Actualizado: 2026-11-01 (Claude)
 - Validación: 192 páginas, 12.119 enlaces internos, 62 anclas, cero rotos; 11 pruebas existentes OK; diff-check OK. HTML de tres fichas comprueba secciones, ejemplos identificados y dateModified actualizado. Sin despliegue.
 
 - 2026-11-30 (Codex, OK explícito de Alex): d276b88 integrado y desplegado. GitHub Pages run 46506946660 success. Tres fichas públicas HTTP 200 y hash idéntico al HTML compilado; IndexNow recibió exclusivamente sus tres URLs (HTTP 200). Build 192 páginas, 12.119 enlaces internos y cero rotos. No acredita nueva indexación ni crecimiento de tráfico.
+
+- 2026-12-13 (Muse, autonomía total salvo dinero concedida por Alex): en curso captación newsletter en fichas y listados. MailerLite corregido a la cuenta CasosAgentes.es con grupo/formulario «Los 5 del lunes» y despliegue automático en GitHub Actions (PR #17). Conectores permanentes verificados: MailerLite, Tally y GitHub limitado a este repo; Search Console en navegador de Muse.
