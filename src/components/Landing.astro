@@ -1,5 +1,5 @@
 ---
-import Base from '../layouts/Base.astro'; import Lista from './Lista.astro'; import { SITE, u } from '../data/meta.js';
+import Base from '../layouts/Base.astro'; import Lista from './Lista.astro'; import NewsletterBox from './NewsletterBox.astro'; import { SITE, u } from '../data/meta.js';
 const { titulo, h1, intro, casos, path, checklist, crumb, robots: robotsProp, descripcion, casosTitulo } = Astro.props; import { MIN_INDEX } from '../data/meta.js'; import { EXTRA } from '../data/extra.js'; const ex = EXTRA[path];
 import { NOINDEX_FACETS } from '../data/meta.js';
 const robots = robotsProp ?? (casos.length >= MIN_INDEX && !NOINDEX_FACETS.includes(path) ? 'index,follow' : 'noindex,follow');
@@ -12,5 +12,6 @@ const jsonld = ex ? [jsonld0, {"@context":"https://schema.org","@type":"FAQPage"
 <p class="stats">{casos.length} {casos.length===1?'caso':'casos'}</p>
 {checklist && <div class="box"><strong>Antes de implantarlo en España</strong><ul>{checklist.map(x=><li>{x}</li>)}</ul></div>}
 <Lista casos={casos} />
+<NewsletterBox />
 {ex && <><h2>Preguntas frecuentes</h2>{ex.faq.map(([q,a])=><><h3>{q}</h3><p>{a}</p></>)}</>}
 </Base>
