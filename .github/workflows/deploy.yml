@@ -1,0 +1,46 @@
+name: Desplegar CasosAgentes
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: deploy-casosagentes
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+          cache: npm
+      - run: npm ci
+      - name: Construir web
+        env:
+          SITE_URL: https://casosagentes.es
+          BASE_PATH: /
+        run: |
+          node scripts/validar-casos.mjs
+          npx astro build
+          touch dist/.nojekyll
+          echo "casosagentes.es" > dist/CNAME
+          if grep -rqE "github\\.io|/casos-ia/" dist; then
+            echo "ERROR: quedan URLs de github.io en dist/"
+            exit 1
+          fi
+      - name: Publicar en GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./dist
+          publish_branch: gh-pages
+          cname: casosagentes.es
+          commit_message: "deploy ${{ github.sha }}"
