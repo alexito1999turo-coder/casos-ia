@@ -2,14 +2,14 @@
 
 > Directorio de casos reales de agentes de IA para autónomos y pymes en España, con resultados, prompt listo para copiar y fuente verificable.
 
-Actualizado: 2026-11-18. 62 casos. Las cifras son las publicadas por cada fuente. Los prompts son ejemplos de CasosAgentes.
+Actualizado: 2026-12-13. 63 casos. Las cifras son las publicadas por cada fuente. Los prompts son ejemplos de CasosAgentes.
 
 ## Sectores
 
 - [IA para hostelería](https://casosagentes.es/sector/hosteleria/): 13 casos. Reservas por teléfono y WhatsApp, TheFork, no-shows y atención 24/7 para bares y restaurantes.
 - [IA para servicios](https://casosagentes.es/sector/servicios/): 10 casos. Autónomos y profesionales: fiscalidad, administración, propuestas y clientes.
 - [IA para salud](https://casosagentes.es/sector/salud/): 10 casos. Clínicas: citas, recordatorios por WhatsApp, no-shows y datos de salud (RGPD).
-- [IA para comercio](https://casosagentes.es/sector/comercio/): 9 casos. Fichas de producto, tiendas PrestaShop/Shopify, atención al cliente y contenido para e-commerce.
+- [IA para comercio](https://casosagentes.es/sector/comercio/): 10 casos. Fichas de producto, tiendas PrestaShop/Shopify, atención al cliente y contenido para e-commerce.
 - [IA para inmobiliaria](https://casosagentes.es/sector/inmobiliaria/): 4 casos. Captación de propietarios, cualificación de leads de Idealista y Fotocasa, visitas y seguimiento por WhatsApp.
 - [IA para abogados y despachos](https://casosagentes.es/sector/abogados/): 4 casos. Despachos de abogados: primera consulta, onboarding de clientes y documentación, con secreto profesional.
 - [IA para academias y formación](https://casosagentes.es/sector/academia/): 4 casos. Academias, autoescuelas y centros de formación: matrículas, altas de alumnos y atención 24/7.
@@ -18,7 +18,7 @@ Actualizado: 2026-11-18. 62 casos. Las cifras son las publicadas por cada fuente
 
 ## Tareas
 
-- [Atención al cliente con IA](https://casosagentes.es/tarea/atencion-cliente/): 24 casos. WhatsApp, teléfono y chat respondidos por agentes de IA.
+- [Atención al cliente con IA](https://casosagentes.es/tarea/atencion-cliente/): 25 casos. WhatsApp, teléfono y chat respondidos por agentes de IA.
 - [Administración con IA](https://casosagentes.es/tarea/admin/): 21 casos. Papeleo, Hacienda, citas y back office.
 - [Marketing con IA](https://casosagentes.es/tarea/marketing/): 7 casos. Contenido, SEO y fichas de producto.
 - [Ventas con IA](https://casosagentes.es/tarea/ventas/): 6 casos. Leads, captación y seguimiento comercial.
@@ -29,8 +29,8 @@ Actualizado: 2026-11-18. 62 casos. Las cifras son las publicadas por cada fuente
 - [ChatGPT / OpenAI](https://casosagentes.es/herramientas/chatgpt/): 21 casos.
 - [WhatsApp Business](https://casosagentes.es/herramientas/whatsapp-business/): 18 casos.
 - [Agente de IA a medida](https://casosagentes.es/herramientas/agente-ia-a-medida/): 15 casos.
+- [Claude](https://casosagentes.es/herramientas/claude/): 6 casos.
 - [Make](https://casosagentes.es/herramientas/make/): 5 casos.
-- [Claude](https://casosagentes.es/herramientas/claude/): 5 casos.
 - [HealthMate](https://casosagentes.es/herramientas/healthmate/): 4 casos.
 - [Kokuai](https://casosagentes.es/herramientas/kokuai/): 3 casos.
 
@@ -98,6 +98,7 @@ Actualizado: 2026-11-18. 62 casos. Las cifras son las publicadas por cada fuente
 - [Alierta Servicios Inmobiliarios (Zaragoza) lanza un ChatGPT especializado en vivienda, alimentado con fuentes oficiales](https://casosagentes.es/casos/alierta-zaragoza-chatgpt-asesor-vivienda/): Sin cifra publicada. Herramienta: Un chat de IA especializado en vivienda, que Heraldo identifica como un «ChatGPT especializado en este sector» y que se nutre de fuentes oficiales. Fuente: https://www.heraldo.es/noticias/economia/2025/06/19/cual-es-mejor-barrio-vivir-zaragoza-primer-chatgpt-inmobiliario-espana-responde-1831220.html (también: https://aliertainmuebles.com/inteligencia-artificial-inmobiliaria/)
 - [Talleres Piba (Daimiel) envía por WhatsApp un presupuesto desglosado y el cliente aprueba cada arreglo antes de empezar](https://casosagentes.es/casos/talleres-piba-daimiel-ia-presupuesto-whatsapp-aprobacion/): Sin cifra publicada. Herramienta: Software con IA para presupuestos por WhatsApp (la prensa no cita el nombre). Fuente: https://www.elespanol.com/eldigitalcastillalamancha/vivir/20260614/kike-mecanico-desconfianza-no-podemos-poner-bombilla-euros-sin-consultar-cliente/1003744285462_0.amp.html
 - [Proyecto Idiomas (Alicante) integra la IA para personalizar el aprendizaje y corregir exámenes, sin sustituir al profesor](https://casosagentes.es/casos/proyecto-idiomas-alicante-ia-personalizar-corregir-examenes/): Sin cifra publicada. Herramienta: Herramientas de IA generativa (la prensa no cita el nombre). Fuente: https://www.elespanol.com/alacant/cultura/educacio/20260207/miedo-academias-inteligencia-artificial-cambios-humano-prevalece/1003744119300_0.html
+- [ALS Sport pone a «Ada», un asistente con Claude, a ayudar a elegir producto y resolver dudas de tallas, envíos y devoluciones](https://casosagentes.es/casos/als-sport-ada-claude-asistente-tienda-running/): Sin cifra publicada. Herramienta: Ada, asistente virtual con modelos de Anthropic (Claude) y respaldo de Google (Gemini), integrado por Área F5 Desarrollo Web S.L. Fuente: https://www.alssport.es/content/42-uso-de-la-inteligencia-artificial-en-als-sport
 
 ## Páginas
 
