@@ -2,13 +2,15 @@
 titulo: "IA en comercio: tiendas online y de barrio"
 descripcion: "Guía basada en los casos de tiendas, ecommerce y comercio de proximidad del directorio."
 sector: comercio
-actualizado: "2026-11-01"
+actualizado: "2026-12-13"
 borrador: false
 ---
 
 ## Fichas de producto y contenido
 
 [Moviltecno](/casos/moviltecno-chatgpt-fichas-producto-blog/) (Almería) usa ChatGPT para describir sus más de 900 productos, escribir posts del blog y guiones de vídeo, revisando siempre el texto antes de publicar. Adrihosan (Valencia, ecommerce de materiales de reforma con ~33.000 productos) aparece en tres casos distintos: una [app aprobada por OpenAI](/casos/adrihosan-app-chatgpt-catalogo-azulejos/) que consulta su catálogo real por MCP y muestra fichas con foto, precio y enlace de compra dentro de ChatGPT; un uso de [Claude conectado por MCP](/casos/adrihosan-claude-mcp-33000-productos/) a WooCommerce, Search Console, Analytics, Google My Business y su ERP para generar fichas, avanzar el SEO de sus categorías, responder reseñas y preparar su newsletter; y el [primer anuncio en ChatGPT Ads en España](/casos/adrihosan-primer-anuncio-chatgpt-espana-100e/), una campaña de 100 € en la que el dueño tuvo que corregir un texto que la IA proponía porque no encajaba con su negocio.
+
+Si tu problema concreto son las fichas de producto, hemos reunido los casos en [descripciones de producto con IA para tu tienda online](/problemas/descripciones-de-producto-con-ia-tienda-online/).
 
 ## Atención y venta personalizada en la web
 
