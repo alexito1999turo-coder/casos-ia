@@ -16,6 +16,8 @@ Si tu problema concreto son las ausencias sin avisar, hemos reunido los casos qu
 
 [Fresneda Fisioterapia](/casos/fresneda-fisioterapia-ana-whatsapp/) (Siero, Asturias) tiene a «Ana», un asistente de IA en WhatsApp Business que reserva, cambia y anula citas, envía recordatorios, abre fichas de alta y lo usa también el propio equipo. Varias clínicas de fisioterapia cuentan una experiencia parecida con HealthMate: en [Més que Fisio](/casos/mes-que-fisio-healthmate/) (Mollet del Vallès) reunió mensajes, llamadas y agenda en un solo sitio; en [Clínica Kinética](/casos/clinica-kinetica-huelva-healthmate/) (Huelva) las preguntas que llegan de noche ya están contestadas a primera hora; en el [Centro de Fisioterapia Miguel Pérez](/casos/fisio-miguel-perez-alicante-healthmate/) (Alicante) el paciente que llama mientras el fisio está en camilla recibe respuesta; y en [Motiva Fisioterapia](/casos/motiva-fisioterapia-healthmate/) (Villafranca de los Caballeros) todo el equipo puede seguir la misma conversación, en vez de contestar cada uno desde su móvil.
 
+Si tu problema concreto es la cita que llega con la clínica cerrada o el equipo ocupado, hemos reunido los casos en [citas y reservas fuera de horario con IA](/problemas/citas-y-reservas-fuera-de-horario-con-ia/).
+
 ## Atención por chat en la web
 
 [Séneca Fisioterapia](/casos/seneca-fisioterapia-langreo-chat-blanca/) (Langreo, Asturias) atiende por chat en su web a cualquier hora con «Blanca», una asistente de IA que orienta sobre fisioterapia, rehabilitación y pilates.
