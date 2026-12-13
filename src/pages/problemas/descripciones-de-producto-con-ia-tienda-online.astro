@@ -1,0 +1,31 @@
+---
+import Landing from '../../components/Landing.astro';
+import casos from '../../data/casos.json';
+import { u } from '../../data/meta.js';
+const slugs = ['yo-pongo-el-hielo-malaga-chatgpt-descripciones-producto', 'moviltecno-chatgpt-fichas-producto-blog', 'adrihosan-claude-mcp-33000-productos', 'als-sport-ada-claude-asistente-tienda-running'];
+const cs = slugs.map(s => casos.find(c => c.slug === s)).filter(Boolean);
+---
+<Landing titulo="Descripciones de producto con IA para tu tienda online: casos reales" h1="Descripciones de producto con IA: 4 tiendas españolas que ya lo hacen" intro="Un catálogo con fichas copiadas, espineadas o vacías no vende ni posiciona, y reescribir cientos de referencias a mano no cabe en la semana de nadie. Estas cuatro tiendas españolas generan sus descripciones con IA desde sus datos de producto; dos publican cuánto tiempo les ahorra." descripcion="Yo pongo el hielo genera con ChatGPT las descripciones de +2.000 productos; Moviltecno y Adrihosan publican el tiempo que ahorran por ficha. Qué hicieron, con cifras y fuente." casos={cs} path="/problemas/descripciones-de-producto-con-ia-tienda-online/" casosTitulo="Los 4 casos" crumb={{ name: 'Comercio', href: '/sector/comercio/' }}>
+<h2>Lo que dicen los casos, sin maquillar</h2>
+<p><a href={u('/casos/yo-pongo-el-hielo-malaga-chatgpt-descripciones-producto/')}>Yo pongo el hielo</a> (Málaga), ecommerce de bebidas con un catálogo de más de 2.000 productos, cuenta por boca de su fundador que «utilizamos ChatGPT a saco para producir las descripciones de producto» y que al salir la API pudieron deshacerse de las descripciones «espineadas» que arrastraban desde el lanzamiento. No publica horas ahorradas ni efecto en ventas de ese cambio: su cifra de 2.200.000 € es la facturación web de 2024, no un resultado de la IA.</p>
+<p>Quien sí mide el tiempo es <a href={u('/casos/moviltecno-chatgpt-fichas-producto-blog/')}>Moviltecno</a> (El Ejido, Almería), tienda online de tecnología con más de 900 productos: su fundador usa ChatGPT para fichas, blog y guiones revisando siempre el texto, y estima que un post pasó de 3-4 horas a 30 minutos, con un tráfico +20-30 % y ventas ~+5 % según su propia estimación, recogida por Emprendedores.es. Y <a href={u('/casos/adrihosan-claude-mcp-33000-productos/')}>Adrihosan</a> (Valencia) llevó el proceso al extremo técnico: con Claude conectado a su catálogo, la ficha de producto pasó de ~1 día a ~10 minutos según el propio negocio.</p>
+<p><a href={u('/casos/als-sport-ada-claude-asistente-tienda-running/')}>ALS Sport</a> aporta la parte de control: además de su asistente «Ada», usa IA con revisión humana antes de publicar para clasificar el catálogo, completar características técnicas y estructurar o redactar descripciones y guías. Sin cifras, pero con la regla que los otros tres también aplican: la IA propone, una persona aprueba.</p>
+<h2>El patrón que se repite</h2>
+<ol>
+<li><strong>Datos verificados primero, texto después.</strong> La descripción sale de tu ficha real (formato, especificaciones, origen, precio), no de lo que el modelo «sepa» del producto. Si un dato no está, se marca y se completa a mano; nunca se inventa.</li>
+<li><strong>Texto único por producto, no espineado.</strong> El objetivo de Yo pongo el hielo no era escribir más rápido lo mismo, era dejar de publicar reescrituras para buscadores. Una descripción que vale para cualquier referencia no vale para ninguna.</li>
+<li><strong>Empieza por lo que se ve.</strong> Tus 20 productos más visitados primero; mide conversión y devoluciones antes de rehacer miles de fichas por API como Adrihosan.</li>
+<li><strong>Revisión humana de lo que compromete.</strong> Precio, disponibilidad, garantías, plazos y cualquier afirmación de producto se comprueban antes de publicar, como hacen Moviltecno y ALS Sport.</li>
+<li><strong>Plantilla fija, tono tuyo.</strong> Misma estructura (qué es, para quién, datos clave) en todo el catálogo; lo que cambia es el contenido de cada producto, no el formato.</li>
+</ol>
+<h2>Prompt para copiar (redactado por CasosAgentes)</h2>
+<blockquote><p>Eres el redactor de [tienda], ecommerce de [sector]. Te paso los datos verificados de un producto: [nombre, marca, formato, especificaciones, origen, precio]. Escribe una descripción original de 120-180 palabras en español de España, con tono [cercano/experto], que explique qué es, para quién encaja y cómo se usa. Usa solo los datos que te doy: si falta un dato, no lo inventes y déjalo marcado como [COMPLETAR]. Nada de frases genéricas que valgan para cualquier producto. Termina con 3 datos clave en viñetas.</p></blockquote>
+<h2>Antes de implantarlo en España</h2>
+<ul>
+<li>La ficha es información precontractual: precio total con impuestos, gastos de envío, desistimiento de 14 días y garantía legal deben ser exactos; una descripción generada que los contradiga es un problema de consumo, no de estilo.</li>
+<li>Si vendes alcohol, alimentación o productos con alegaciones de salud, la descripción tiene límites legales propios (publicidad de alcohol, etiquetado, alegaciones autorizadas): revísala como revisarías la etiqueta.</li>
+<li>No publiques miles de fichas casi idénticas de golpe: es justo el patrón de contenido masivo de baja calidad que los buscadores penalizan y que Yo pongo el hielo quiso jubilar.</li>
+<li>Guarda qué datos alimentaron cada descripción y quién la aprobó; si un cliente reclama por una característica inventada, necesitas poder rastrearla.</li>
+</ul>
+<p>El panorama del sector está en la <a href={u('/guias/comercio/')}>guía de IA en comercio</a> y en los <a href={u('/sector/comercio/')}>casos de comercio</a>; las herramientas de estos casos son <a href={u('/herramientas/chatgpt/')}>ChatGPT</a> y <a href={u('/herramientas/claude/')}>Claude</a>.</p>
+</Landing>
