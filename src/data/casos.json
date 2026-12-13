@@ -1616,5 +1616,32 @@
     "primerPaso": "Pega en un asistente de IA tu catálogo resumido y tus políticas de envío y devolución, dale el prompt y hazle las 10 preguntas que más te repiten los clientes; comprueba que no inventa precios ni plazos y que deriva a una persona cuando debe.",
     "publicado": "2026-12-13",
     "revisado": "2026-12-13"
+  },
+  {
+    "slug": "yo-pongo-el-hielo-malaga-chatgpt-descripciones-producto",
+    "titulo": "Yo pongo el hielo (Málaga) produce con ChatGPT las descripciones de su catálogo de más de 2.000 productos",
+    "resumen": "Yago González, fundador y CMO entonces de Yo pongo el hielo, ecommerce malagueño de bebidas, cuenta en su blog que en 2024 «utilizamos ChatGPT a saco para producir las descripciones de producto» y que, al salir la API, pudieron deshacerse de las descripciones «espineadas» (reescritas para buscadores) que arrastraban desde el lanzamiento. El catálogo superaba los 2.000 productos y el canal web facturó 2.200.000 € en 2024, según el propio fundador. La IA también apoyaba el email diario, banners y diseños, redes sociales, operaciones (comparar facturas de logística y meter facturas en el sistema), traducciones y el código del equipo de IT: «No hay una sola pieza que haya salido de mitad de año en adelante sin que haya pasado por el tamiz de alguna IA».",
+    "resultado": null,
+    "resultadoNota": "Sin cifra de ahorro atribuible a la IA: el fundador publica cifras del negocio en 2024 (2.200.000 € de facturación web, más de 2.000 productos, 1.360.000 sesiones sin bots), pero no horas ahorradas ni efecto medido de las descripciones generadas con ChatGPT. No atribuir la facturación a la IA.",
+    "sector": "comercio",
+    "tarea": "marketing",
+    "herramienta": "ChatGPT (y su API) para descripciones de producto",
+    "herramientas": [
+      "chatgpt"
+    ],
+    "prompt": "Prompt sugerido para descripciones como las de Yo pongo el hielo: «Eres el redactor de [tienda], ecommerce de [sector]. Te paso los datos verificados de un producto: [nombre, marca, formato, graduación o especificaciones, origen, precio]. Escribe una descripción original de 120-180 palabras en español de España, con tono [cercano/experto], que explique qué es, para quién encaja y cómo se usa o se sirve. Usa solo los datos que te doy: si falta un dato, no lo inventes y déjalo marcado como [COMPLETAR]. Nada de texto reescrito para buscadores ni frases genéricas que valgan para cualquier producto. Termina con 3 datos clave en viñetas.» Repite por producto o por lote con la API, revisando una muestra antes de publicar.",
+    "adaptacion": "El salto copiable no es «que la IA escriba», es jubilar el texto espineado: descripciones únicas por producto generadas desde tus datos verificados (formato, origen, especificaciones) y revisadas por una persona antes de publicar, sobre todo precio, disponibilidad y afirmaciones de producto. Si vendes alcohol, la descripción no puede dirigirse a menores ni atribuir beneficios saludables (normativa española de publicidad de bebidas alcohólicas); revisa también que el checkout verifica la edad. Empieza por tus 20 productos más vistos y compara conversión antes de rehacer todo el catálogo.",
+    "fuente": "Yago González, fundador de Yo pongo el hielo (blog del propio negocio, «Resumen de Yo pongo el hielo en 2024»)",
+    "fuenteUrl": "https://yagogonzalez.com/resumen-de-yo-pongo-el-hielo-en-2024/",
+    "fuenteTipo": "cliente",
+    "fecha": "2025-01-09",
+    "ciudad": "Málaga",
+    "tituloSeo": "Yo pongo el hielo: descripciones con ChatGPT para +2.000 productos",
+    "descripcionSeo": "El fundador de Yo pongo el hielo (Málaga) cuenta que producen con ChatGPT las descripciones de su catálogo de más de 2.000 productos y jubilaron el texto «espineado» al salir la API.",
+    "esParaTi": "Para tiendas online con catálogo amplio (cientos o miles de referencias) cuyas fichas son texto reescrito, copiado del proveedor o directamente inexistente.",
+    "costeOrientativo": "Estimación de CasosAgentes: 0 € de puesta en marcha para probar el prompt con tus 20 productos principales y 20-25 €/mes con un asistente de IA de pago para uso manual; generar por API para miles de referencias es un coste por uso aparte y la fuente no publica el suyo.",
+    "primerPaso": "Coge tus 10 productos más vistos, pasa sus datos verificados por el prompt y compara las descripciones con las actuales; publica solo las que una persona haya revisado dato a dato.",
+    "publicado": "2026-12-13",
+    "revisado": "2026-12-13"
   }
 ]
