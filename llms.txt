@@ -2,11 +2,11 @@
 
 > Directorio de casos reales de agentes de IA para autónomos y pymes en España, con resultados, prompt listo para copiar y fuente verificable.
 
-Actualizado: 2026-12-16. 66 casos. Las cifras son las publicadas por cada fuente. Los prompts son ejemplos de CasosAgentes.
+Actualizado: 2026-12-17. 67 casos. Las cifras son las publicadas por cada fuente. Los prompts son ejemplos de CasosAgentes.
 
 ## Sectores
 
-- [IA para hostelería](https://casosagentes.es/sector/hosteleria/): 14 casos. Reservas por teléfono y WhatsApp, TheFork, no-shows y atención 24/7 para bares y restaurantes.
+- [IA para hostelería](https://casosagentes.es/sector/hosteleria/): 15 casos. Reservas por teléfono y WhatsApp, TheFork, no-shows y atención 24/7 para bares y restaurantes.
 - [IA para salud](https://casosagentes.es/sector/salud/): 11 casos. Clínicas: citas, recordatorios por WhatsApp, no-shows y datos de salud (RGPD).
 - [IA para comercio](https://casosagentes.es/sector/comercio/): 11 casos. Fichas de producto, tiendas PrestaShop/Shopify, atención al cliente y contenido para e-commerce.
 - [IA para servicios](https://casosagentes.es/sector/servicios/): 10 casos. Autónomos y profesionales: fiscalidad, administración, propuestas y clientes.
@@ -18,7 +18,7 @@ Actualizado: 2026-12-16. 66 casos. Las cifras son las publicadas por cada fuente
 
 ## Tareas
 
-- [Atención al cliente con IA](https://casosagentes.es/tarea/atencion-cliente/): 27 casos. WhatsApp, teléfono y chat respondidos por agentes de IA.
+- [Atención al cliente con IA](https://casosagentes.es/tarea/atencion-cliente/): 28 casos. WhatsApp, teléfono y chat respondidos por agentes de IA.
 - [Administración con IA](https://casosagentes.es/tarea/admin/): 21 casos. Papeleo, Hacienda, citas y back office.
 - [Marketing con IA](https://casosagentes.es/tarea/marketing/): 8 casos. Contenido, SEO y fichas de producto.
 - [Ventas con IA](https://casosagentes.es/tarea/ventas/): 6 casos. Leads, captación y seguimiento comercial.
@@ -27,8 +27,8 @@ Actualizado: 2026-12-16. 66 casos. Las cifras son las publicadas por cada fuente
 ## Herramientas
 
 - [ChatGPT / OpenAI](https://casosagentes.es/herramientas/chatgpt/): 22 casos.
-- [WhatsApp Business](https://casosagentes.es/herramientas/whatsapp-business/): 20 casos.
-- [Agente de IA a medida](https://casosagentes.es/herramientas/agente-ia-a-medida/): 17 casos.
+- [WhatsApp Business](https://casosagentes.es/herramientas/whatsapp-business/): 21 casos.
+- [Agente de IA a medida](https://casosagentes.es/herramientas/agente-ia-a-medida/): 18 casos.
 - [Claude](https://casosagentes.es/herramientas/claude/): 6 casos.
 - [Make](https://casosagentes.es/herramientas/make/): 5 casos.
 - [HealthMate](https://casosagentes.es/herramientas/healthmate/): 4 casos.
@@ -102,6 +102,7 @@ Actualizado: 2026-12-16. 66 casos. Las cifras son las publicadas por cada fuente
 - [Yo pongo el hielo (Málaga) produce con ChatGPT las descripciones de su catálogo de más de 2.000 productos](https://casosagentes.es/casos/yo-pongo-el-hielo-malaga-chatgpt-descripciones-producto/): Sin cifra publicada. Herramienta: ChatGPT (y su API) para descripciones de producto. Fuente: https://yagogonzalez.com/resumen-de-yo-pongo-el-hielo-en-2024/
 - [Clínica Leonor Guerrero (Murcia) abre de 16:00 a 20:00 y deja las citas fuera de horario a «María», su asistente de IA](https://casosagentes.es/casos/clinica-leonor-guerrero-murcia-asistente-maria-citas/): Sin cifra publicada. Herramienta: Asistente virtual «María» con IA de Anthropic (chat web, WhatsApp y correo) sobre reserva online propia. Fuente: https://ginecologaleonorguerrero.com/politica-de-privacidad
 - [Beddy Hostels (Madrid) funciona sin recepción: «Nico», su agente de IA, cubrió 719 h de recepción desde septiembre según Futuram](https://casosagentes.es/casos/beddy-hostels-madrid-nico-agente-ia-recepcion-24h/): 719 h de trabajo de recepción cubiertas desde septiembre hasta el 23-11-2026 y 1.420,72 € cobrados automáticamente en dos semanas, según Futuram (proveedor). Al ritmo de finales de noviembre, el proveedor lo equivale a 3,2 recepcionistas a jornada completa (≈90.700 €/año orientativos a 16 €/h). Herramienta: Agente de IA «Nico» a medida de Futuram (web, WhatsApp, correo y Booking) conectado a reservas, pagos y cerraduras. Fuente: https://futuram.io/casos/beddy-hostels (también: https://futuram.io/blog/ia-para-hoteles) (también: https://www.hostelworld.com/es/hoteles/p/339137/beddy-hostels-free-breakfast-towels-and-luggage/)
+- [Puerto Noble (Madrid): su agente de IA atendió 1.833 llamadas e hizo más de 240 reservas en 9 semanas, según NeoAttack](https://casosagentes.es/casos/puerto-noble-madrid-agente-ia-telefono-whatsapp-reservas/): 1.833 llamadas atendidas en 9 semanas (21-09 a 23-11-2026), 73 % resueltas sin pasar a una persona, +240 reservas hechas por la IA y 4.877 mensajes de WhatsApp contestados, según NeoAttack (proveedor). El proveedor estima el valor de esas mesas en más de 20.000 € (240 reservas × 4 personas × 25 €). Herramienta: Agente de teléfono y WhatsApp con IA a medida de NeoAttack, conectado al sistema de reservas. Fuente: https://neoattack.com/agencia-ia/agente-telefono/ (también: https://neoattack.com/opiniones/) (también: https://www.puertonoble.com/menu-del-dia/)
 
 ## Páginas
 
