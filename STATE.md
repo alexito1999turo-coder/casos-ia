@@ -267,3 +267,5 @@ Actualizado: 2026-11-01 (Claude)
 
 - 2026-12-13 (Muse, ejecución CEO aprobada por Alex): en curso caso Yo pongo el hielo (Málaga, propio negocio, sin cifra atribuible a la IA) + página /problemas/descripciones-de-producto-con-ia-tienda-online/ + página cuña /problemas/citas-y-reservas-fuera-de-horario-con-ia/ (FrouFrou, FaceStylist, Séneca, Excelsior; cifras solo de las fichas, atribuidas a proveedor/prensa). Validación, build y check-links antes de PR.
 - 2026-12-13 (Muse, resultado): PR #20 fusionado (merge c0beb34), Actions «Desplegar CasosAgentes» y «pages build and deployment» success. En vivo y verificadas: /casos/yo-pongo-el-hielo-malaga-chatgpt-descripciones-producto/, /problemas/descripciones-de-producto-con-ia-tienda-online/ y /problemas/citas-y-reservas-fuera-de-horario-con-ia/ (64 casos). Validación: validar-casos 0 errores/0 avisos, build 198 páginas, check-links 13.092 enlaces 0 rotos.
+
+- 2026-12-21 (Muse, decisión CEO por delegación de Alex «lo que tú veas mejor»): en curso instalar Cloudflare Web Analytics sin cookies en todas las páginas (beacon en Base.astro) y actualizar privacidad; medir visitas/páginas/fuentes y UTM en destino.
