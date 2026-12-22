@@ -16,6 +16,7 @@ Actualizado: 2026-12-21. 68 casos. Las cifras son las publicadas por cada fuente
 - [Citas y reservas fuera de horario con IA](https://casosagentes.es/problemas/citas-y-reservas-fuera-de-horario-con-ia/): negocios españoles que atienden llamadas, WhatsApp y chat cuando están cerrados, con porcentaje fuera de horario según cada fuente.
 - [Reducir no-shows en clínicas con WhatsApp](https://casosagentes.es/problemas/reducir-no-shows-clinicas-whatsapp/): confirmaciones y recordatorios automatizados en clínicas, con cifras de ausencias atribuidas.
 - [Recepción 24 horas en un hotel pequeño con IA](https://casosagentes.es/problemas/recepcion-24-horas-hotel-pequeno-ia/): alojamientos que cubren la noche sin recepción presencial.
+- [Reservas de restaurante por teléfono con IA](https://casosagentes.es/problemas/reservas-restaurante-telefono-ia/): restaurantes que atienden llamadas y WhatsApp con un agente que reserva sobre disponibilidad real, con cifras atribuidas.
 - [Descripciones de producto con IA para tienda online](https://casosagentes.es/problemas/descripciones-de-producto-con-ia-tienda-online/): comercios que generan fichas de producto con IA, con tiempos antes/después.
 
 ## Sectores
