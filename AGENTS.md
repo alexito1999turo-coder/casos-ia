@@ -14,6 +14,7 @@ CasosAgentes (https://casosagentes.es): directorio estático en Astro de casos r
 - Compilar con validación previa: `npm run build` (si faltan datos del titular, usar `npm run build:preview`, validando antes manualmente)
 - Comprobar enlaces internos tras compilar: `node scripts/check-links.mjs`
 - Desplegar: `bash deploy/publish-gh-pages.sh` — **solo con OK de Alex**.
+- Comprobar IndexNow sin enviar: `node scripts/notificar-indexnow.mjs --dry-run`. El despliegue lo notifica automáticamente después del push; un fallo de IndexNow avisa, pero no invalida un despliegue correcto.
 
 ## Reglas para Codex
 
