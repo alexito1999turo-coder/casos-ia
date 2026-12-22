@@ -1,0 +1,104 @@
+---
+import Base from '../../layouts/Base.astro'; import { u } from '../../data/meta.js';
+import { mlKitAction, mlAction } from '../../data/config.mjs';
+const action = mlKitAction(); const nlAction = mlAction();
+const faq = [
+ {q:'¿Qué es este kit y cuánto cuesta?',a:'Es un PDF gratuito de 8 páginas de CasosAgentes para restaurantes con reservas por teléfono: tres casos reales españoles con cifra atribuida y cautela, un estimador de ventas brutas potenciales con tus números, una checklist de 7 preguntas y un prompt copiable. Cuesta tu email, nada más.'},
+ {q:'¿Qué pasa con mi email?',a:'Te enviamos un correo para confirmar la dirección (doble opt-in) y, al confirmar, otro con el enlace de descarga del kit. Pedir el kit no te suscribe a la newsletter «Los 5 del lunes»: eso solo ocurre si marcas su casilla aparte, que viene desmarcada. Puedes darte de baja en cualquier envío.'},
+ {q:'¿Las cifras del kit son ventas demostradas?',a:'No. Son cifras publicadas por cada fuente —en estos tres casos, los proveedores BluchIA, Solwees y NeoAttack— y el kit dice en cada tarjeta qué demuestran y qué no, incluida la discrepancia entre las 1.833 llamadas de cabecera de Puerto Noble y las 1.618 que suma su desglose semanal.'},
+];
+const jsonld = [
+ {"@context":"https://schema.org","@type":"WebPage","name":"Kit gratuito para restaurantes: reservas fuera de horario","inLanguage":"es-ES","description":"Kit gratuito de CasosAgentes para restaurantes que pierden reservas cuando nadie puede coger el teléfono: 3 casos reales con cifra atribuida, estimador, checklist y prompt."},
+ {"@context":"https://schema.org","@type":"FAQPage","mainEntity":faq.map(f=>({"@type":"Question","name":f.q,"acceptedAnswer":{"@type":"Answer","text":f.a}}))},
+];
+---
+<Base title="Kit gratuito para restaurantes: reservas fuera de horario" description="¿Cuántas reservas pierde tu restaurante cuando nadie puede coger el teléfono? Kit gratuito: 3 casos reales con cifra atribuida, estimador con tus números, checklist y prompt. 10 minutos." crumbs={[{name:'Kits'},{name:'Restaurantes'}]} jsonld={jsonld}>
+<style>
+.kit-hero{max-width:820px}.kit-hero h1{font-size:clamp(1.9rem,4.6vw,3rem);line-height:1.05;letter-spacing:-.035em;margin:10px 0 14px}
+.kit-hero h1 em{font-style:normal;color:var(--violet)}
+.eyebrow{font:600 .72rem var(--mono);text-transform:uppercase;letter-spacing:.14em;color:var(--cyan)}
+.kit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:14px;margin:18px 0}
+.kit-card{border:1px solid var(--line);border-radius:var(--r);padding:16px;background:var(--card)}
+.kit-card .num{font-size:1.7rem;font-weight:750;color:var(--violet);letter-spacing:-.03em}
+.kit-form{max-width:520px;display:grid;gap:10px}
+.kit-form label.chk{display:flex;gap:8px;align-items:flex-start;font-size:.88rem}
+.kit-form label.chk input{width:auto;-webkit-appearance:auto;appearance:auto;margin-top:4px}
+.est{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:14px 0}
+.est label{font-size:.88rem;display:grid;gap:6px}
+.est-out{border:2px solid var(--violet);border-radius:var(--r);padding:16px;margin:14px 0}
+</style>
+<div class="kit-hero">
+<p class="eyebrow">Kit gratuito · Hostelería · 10 minutos</p>
+<h1>¿Cuántas reservas pierde tu restaurante cuando <em>nadie puede coger el teléfono</em>?</h1>
+<p>Tres restaurantes españoles ya atienden ese hueco con IA. En 10 minutos verás cómo, estimarás tu volumen con tus números y decidirás si merece la pena investigarlo en tu local. Sin humo: cada cifra dice quién la publica y qué no demuestra. Para restaurantes con reservas por teléfono.</p>
+</div>
+
+<h2>Primero, un caso real (sin dejar tu email)</h2>
+<div class="kit-card">
+<p><strong>La taberna La Victoria</strong> (Rincón de la Victoria, Málaga) puso un asistente que atiende reservas por teléfono y chat web también con el restaurante cerrado.</p>
+<p><span class="num">156 de 270</span> reservas gestionadas se produjeron con el restaurante cerrado —aproximadamente un 58 %, cálculo derivado de las cifras publicadas por <strong>BluchIA</strong>, su proveedor—.</p>
+<p><strong>Cautela:</strong> son reservas gestionadas, no ventas adicionales demostradas; sin línea base de llamadas perdidas no se puede afirmar cuánto es ingreso nuevo. <a href={u('/casos/taberna-la-victoria-rincon-de-la-victoria-bluchia-reservas/')}>Ficha completa del caso →</a></p>
+</div>
+<p>En el kit van también <a href={u('/casos/froufrou-marbella-ia-reservas-telefono/')}>FrouFrou</a> (desvío a la IA tras 15 segundos sin respuesta en pleno servicio; 468 reservas y 18 % fuera de horario, según Solwees) y <a href={u('/casos/puerto-noble-madrid-agente-ia-telefono-whatsapp-reservas/')}>Puerto Noble</a> (tres restaurantes en Madrid; más de 240 reservas hechas por la IA en 9 semanas, según NeoAttack, con su discrepancia de llamadas escrita tal cual).</p>
+
+<h2>Estima tu volumen antes de pedir nada</h2>
+<p>Con una semana típica. El resultado es una <strong>estimación de ventas brutas potenciales</strong> bajo tus supuestos: no es beneficio, ni ahorro, ni dinero recuperado. Si no sabes cuántos contactos pierdes, no inventes el dato: mide dos semanas y vuelve.</p>
+<div class="est">
+<label>Contactos de reserva que no atendéis a tiempo por semana<input type="number" id="est-contactos" min="0" value="20"></label>
+<label>% que habría acabado en reserva<input type="number" id="est-pct-reserva" min="0" max="100" value="50"></label>
+<label>Ticket medio por reserva (€)<input type="number" id="est-ticket" min="0" value="60"></label>
+<label>% que podría atenderse con disponibilidad y respuesta a tiempo<input type="number" id="est-pct-rec" min="0" max="100" value="50"></label>
+</div>
+<div class="est-out" role="status" aria-live="polite"><strong id="est-resultado">≈ 1.300 €/mes</strong> de ventas brutas potenciales estimadas con esos supuestos. Antes de interpretar: ¿tienes mesas libres en esas franjas?, ¿era reserva o solo consulta?, ¿habría reservado por otro canal?, ¿qué coste total tendría la solución frente al margen de esas reservas? Si el resultado sale bajo, también es una conclusión útil: quizá tu prioridad no sea automatizar reservas.</div>
+
+<h2>Qué contiene el kit (PDF, 8 páginas)</h2>
+<div class="kit-grid">
+<div class="kit-card"><strong>3 casos comparables</strong><p>Qué hacen, qué cifra publica la fuente y qué no demuestra, con comparación «si tu problema es…» para encontrar el caso parecido al tuyo.</p></div>
+<div class="kit-card"><strong>Estimador de ventas</strong><p>Tu volumen potencial con tus llamadas, tus porcentajes y tu ticket. Nada de ahorros prometidos.</p></div>
+<div class="kit-card"><strong>Checklist de 7 preguntas</strong><p>Disponibilidad real, derivación a una persona, datos personales y medición, antes de contratar nada.</p></div>
+<div class="kit-card"><strong>Prompt copiable</strong><p>Un texto listo para diseñar tu versión en tres fases: medir, probar limitado y evaluar a los 30 días.</p></div>
+</div>
+
+<h2>Recibe el kit por email</h2>
+{action ? <form class="kit-form" method="post" action={action} data-kit data-nl={nlAction}>
+<input type="email" name="fields[email]" required placeholder="tu@email.com" aria-label="Email" autocomplete="email">
+<select name="fields[tipo_de_negocio]" aria-label="Tipo de negocio">
+<option value="">Tipo de negocio (opcional)</option>
+<option value="restaurante">Restaurante</option>
+<option value="bar-cafeteria">Bar o cafetería</option>
+<option value="grupo-hostelero">Grupo hostelero</option>
+<option value="otro">Otro negocio</option>
+</select>
+<input type="hidden" name="ml-submit" value="1"><input type="hidden" name="anticsrf" value="true">
+<input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
+<label class="chk"><input type="checkbox" name="gdpr[]" value="kit-restaurantes" required> <span>Acepto recibir el kit gratuito por email y he leído la <a href={u('/privacidad')}>política de privacidad</a>.</span></label>
+<label class="chk"><input type="checkbox" id="kit-newsletter"> <span>Además, quiero recibir «Los 5 del lunes», la newsletter gratuita con 5 casos reales cada semana. Casilla opcional y separada: sin marcarla, solo recibes el kit.</span></label>
+<p style="margin:0"><small><strong>Protección de datos.</strong> Responsable: el titular de CasosAgentes (<a href={u('/aviso-legal')}>aviso legal</a>). Finalidad: enviarte el kit y, solo si marcas la segunda casilla, la newsletter. Base: tu consentimiento, con confirmación por email (doble opt-in). Encargado: MailerLite Limited (Irlanda), que mide aperturas y clics. Sin llamadas ni reuniones: todo por email. Baja en cualquier envío. Más en <a href={u('/privacidad')}>privacidad</a>.</small></p>
+<button type="submit">Enviar mi kit gratuito</button>
+<p class="kitmsg" role="status" aria-live="polite" style="margin:0"></p>
+</form> : <p>El formulario está en preparación. Escríbenos a <a href="mailto:hola@casosagentes.es">hola@casosagentes.es</a> y te enviamos el kit por email.</p>}
+
+<h2>Preguntas frecuentes</h2>
+{faq.map(f=><div><h3>{f.q}</h3><p>{f.a}</p></div>)}
+<p>El problema desarrollado con cinco casos está en <a href={u('/problemas/reservas-restaurante-telefono-ia/')}>reservas de restaurante por teléfono con IA</a> y el panorama del sector, en los <a href={u('/sector/hosteleria/')}>casos de hostelería</a>.</p>
+
+<script is:inline>
+const fmt=n=>'≈ '+Math.round(n).toLocaleString('es-ES')+' €/mes';
+const calc=()=>{const v=id=>Math.max(0,parseFloat(document.getElementById(id).value)||0);
+const r=v('est-contactos')*4.33*(Math.min(100,v('est-pct-reserva'))/100)*v('est-ticket')*(Math.min(100,v('est-pct-rec'))/100);
+document.getElementById('est-resultado').textContent=fmt(r)};
+['est-contactos','est-pct-reserva','est-ticket','est-pct-rec'].forEach(id=>document.getElementById(id).addEventListener('input',calc));calc();
+document.querySelectorAll('form[data-kit]').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();
+const m=f.querySelector('.kitmsg'),b=f.querySelector('button');if(f.website.value)return;b.disabled=true;m.textContent='Enviando…';
+const post=async(url,fd)=>{const r=await fetch(url,{method:'POST',body:fd,headers:{Accept:'application/json'}});const j=await r.json().catch(()=>({}));return r.ok&&j.success===true};
+try{const ok=await post(f.action,new FormData(f));
+if(!ok){m.textContent='No se ha podido completar el alta. Revisa el email e inténtalo de nuevo.';b.disabled=false;return}
+let extra='';
+if(f.querySelector('#kit-newsletter').checked&&f.dataset.nl){const fd=new FormData();
+fd.append('fields[email]',f.querySelector('input[type=email]').value);fd.append('ml-submit','1');fd.append('anticsrf','true');fd.append('gdpr[]','newsletter');
+extra=await post(f.dataset.nl,fd)?' También te llegará la confirmación de la newsletter, en un correo aparte.':' La newsletter no se ha podido registrar; el kit sí.'}
+f.querySelectorAll('input,select,label,button').forEach(x=>x.hidden=true);
+m.textContent='Casi está: te hemos enviado un email para confirmar tu dirección. Al confirmar, te llega el kit en otro correo con el enlace de descarga.'+extra}
+catch(_){m.textContent='No se ha podido conectar con el servicio de envío. Inténtalo más tarde.';b.disabled=false}}));
+</script>
+</Base>

@@ -23,6 +23,9 @@ export const TITULAR = {
 export const MAILERLITE = {
   accountId: '2755233',
   formId: '206692842367616164',
+  // Kit gratuito restaurantes (grupo y formulario propios, doble opt-in;
+  // entrega automática por automatización al unirse al grupo tras confirmar).
+  kitRestaurantesFormId: '207567898580878829',
 };
 
 // Formularios Tally (ID corto de la URL tally.so/r/<ID>).
@@ -48,6 +51,8 @@ export const titularPendiente = () => Object.values(TITULAR).some(v => !String(v
 export const formsOn = () => !titularPendiente();
 export const mlAction = () => (formsOn() && MAILERLITE.accountId && MAILERLITE.formId)
   ? `https://assets.mailerlite.com/jsonp/${MAILERLITE.accountId}/forms/${MAILERLITE.formId}/subscribe` : '';
+export const mlKitAction = () => (formsOn() && MAILERLITE.accountId && MAILERLITE.kitRestaurantesFormId)
+  ? `https://assets.mailerlite.com/jsonp/${MAILERLITE.accountId}/forms/${MAILERLITE.kitRestaurantesFormId}/subscribe` : '';
 export const tallyId = id => formsOn() && id ? id : '';
 export const tallyUrl = id => id ? `https://tally.so/r/${id}` : '';
 export const tallyEmbed = id => id ? `https://tally.so/embed/${id}?alignLeft=1&hideTitle=1&transparentBackground=1` : '';
