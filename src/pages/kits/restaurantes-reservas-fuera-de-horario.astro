@@ -79,7 +79,7 @@ const jsonld = [
 </form> : <p>El formulario está en preparación. Escríbenos a <a href="mailto:hola@casosagentes.es">hola@casosagentes.es</a> y te enviamos el kit por email.</p>}
 
 <h2>Preguntas frecuentes</h2>
-{faq.map(f=><><h3>{f.q}</h3><p>{f.a}</p></>)}
+{faq.map(f=><div><h3>{f.q}</h3><p>{f.a}</p></div>)}
 <p>El problema desarrollado con cinco casos está en <a href={u('/problemas/reservas-restaurante-telefono-ia/')}>reservas de restaurante por teléfono con IA</a> y el panorama del sector, en los <a href={u('/sector/hosteleria/')}>casos de hostelería</a>.</p>
 
 <script is:inline>
