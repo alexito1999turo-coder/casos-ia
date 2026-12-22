@@ -1,0 +1,31 @@
+---
+import Landing from '../../components/Landing.astro';
+import casos from '../../data/casos.json';
+import { u } from '../../data/meta.js';
+const slugs = ['grupo-ceviche-agente-voz-reservas-thefork', 'puerto-noble-madrid-agente-ia-telefono-whatsapp-reservas', 'taberna-la-victoria-rincon-de-la-victoria-bluchia-reservas', 'froufrou-marbella-ia-reservas-telefono', 'bacai-valencia-ia-reservas-whatsapp-carta'];
+const cs = slugs.map(s => casos.find(c => c.slug === s)).filter(Boolean);
+---
+<Landing titulo="Reservas de restaurante por teléfono con IA: casos reales" h1="Reservas de restaurante por teléfono con IA: 5 restaurantes españoles que ya no cortan el servicio" intro="El teléfono suena justo en pleno servicio, con la sala llena y nadie libre para cogerlo. Estos cinco restaurantes españoles pusieron un agente de IA a atender llamadas y WhatsApp y a reservar sobre la disponibilidad real; tres publican cuántas reservas gestionó y uno, cuánto dinero dice haber recuperado." descripcion="Grupo Ceviche recuperó 312.000 € según su proveedor; Puerto Noble atendió más de 1.600 llamadas en 9 semanas según NeoAttack; La Victoria gestionó 270 reservas, el 58 % con el local cerrado, según BluchIA. Qué hicieron, con cifras y fuente." casos={cs} path="/problemas/reservas-restaurante-telefono-ia/" casosTitulo="Los 5 casos" crumb={{ name: 'Hostelería', href: '/sector/hosteleria/' }}>
+<h2>Lo que dicen los casos, sin maquillar</h2>
+<p>La cifra grande es la de <a href={u('/casos/grupo-ceviche-agente-voz-reservas-thefork/')}>Grupo Ceviche</a> (7 marcas de cocina peruana en España): sustituyó su call center externo por un agente de voz que lee y escribe disponibilidad directamente en TheFork, y su proveedor, Bookline, habla de 312.000 € recuperados. Es la cifra del titular del proveedor, con el desglose en su informe descargable, y corresponde a un grupo grande con mucho volumen de llamadas: no es lo que debe esperar un restaurante único, ni una medición independiente.</p>
+<p>En volumen de llamadas, <a href={u('/casos/puerto-noble-madrid-agente-ia-telefono-whatsapp-reservas/')}>Puerto Noble</a> (Madrid, tres restaurantes) atendió con su agente más de 1.600 llamadas en 9 semanas, resolvió el 73 % sin pasar a una persona e hizo más de 240 reservas en la misma llamada, según NeoAttack, el proveedor. En la ficha contamos también que su desglose semanal suma 1.618 llamadas y no las 1.833 de cabecera, y que los «más de 20.000 €» son una estimación del valor de las mesas, no ingreso demostrado.</p>
+<p>El dato de horario es el de <a href={u('/casos/taberna-la-victoria-rincon-de-la-victoria-bluchia-reservas/')}>La taberna La Victoria</a> (Rincón de la Victoria, Málaga): según BluchIA, su proveedor, gestionó 270 reservas por teléfono y chat web en unas 6 semanas, 114 durante el servicio y 156 (el 58 %) con el restaurante cerrado. Son reservas gestionadas, no ventas adicionales demostradas: no se sabe cuántos clientes habrían vuelto a llamar por otro canal.</p>
+<p>El modelo de respaldo lo muestra <a href={u('/casos/froufrou-marbella-ia-reservas-telefono/')}>FrouFrou</a> (Marbella): el teléfono suena primero 15 segundos para el equipo y, si nadie puede cogerlo, la IA toma la reserva, responde sobre carta, terraza y alergias y escribe en el calendario. Según la telemetría de su proveedor, Solwees, gestionó 468 reservas desde el 1 de abril de 2026 y el 18 % entró fuera de horario. Y <a href={u('/casos/bacai-valencia-ia-reservas-whatsapp-carta/')}>Bacai</a> (Valencia), recogido por Las Provincias, gestiona reservas por WhatsApp con una IA que conversa con el cliente antes de que llegue; la pieza no publica cifras de resultado atribuidas a la IA.</p>
+<h2>El patrón que se repite</h2>
+<ol>
+<li><strong>Disponibilidad real, no recados.</strong> Grupo Ceviche escribe en TheFork y FrouFrou en su calendario de reservas. Un agente que solo toma nota pierde la reserva que quería cerrar en esa llamada.</li>
+<li><strong>Respaldo en servicio, cobertura fuera de horario.</strong> El equipo coge primero cuando puede; la IA cubre servicio, noche y horas punta, que es donde La Victoria concentra el 58 % de sus reservas gestionadas según su proveedor.</li>
+<li><strong>Alcance cerrado.</strong> Reservar, cambiar, anular e informar de carta, terraza, alergias y horarios. Grupos grandes, eventos y peticiones especiales pasan a una persona con los datos ya tomados.</li>
+<li><strong>Medir antes de contratar.</strong> Cuenta dos semanas las llamadas perdidas en servicio y fuera de horario y su valor medio por reserva. Sin esa línea base no hay ROI calculable, como advierte el propio caso de La Victoria.</li>
+</ol>
+<h2>Plantilla para copiar (redactada por CasosAgentes)</h2>
+<blockquote><p>Hola, soy el asistente virtual de [restaurante]. Puedo reservarte mesa ahora mismo: dime día, hora y cuántas personas sois, y te confirmo con los huecos reales. Si prefieres hablar con una persona, te llamamos en horario de apertura.</p></blockquote>
+<h2>Antes de implantarlo en España</h2>
+<ul>
+<li>El asistente debe identificarse como IA ante el cliente (AI Act, aplicable desde agosto de 2026 según recogen las fichas); nunca hacerse pasar por una persona del equipo.</li>
+<li>En WhatsApp, escribir primero exige plantillas aprobadas por Meta y consentimiento; responder a quien te escribe es el flujo de estos casos.</li>
+<li>Alergias e intolerancias: información de carta sí, garantías sanitarias no; ante la duda, derivar a una persona.</li>
+<li>Confirmación y recordatorio forman parte del mismo circuito: una reserva que nadie confirma se convierte en mesa vacía.</li>
+</ul>
+<p>El problema hermano está en <a href={u('/problemas/citas-y-reservas-fuera-de-horario-con-ia/')}>citas y reservas fuera de horario con IA</a>; el panorama del sector, en los <a href={u('/sector/hosteleria/')}>casos de hostelería</a>.</p>
+</Landing>
