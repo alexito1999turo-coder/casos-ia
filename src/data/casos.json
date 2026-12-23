@@ -230,8 +230,8 @@
   "slug": "fresneda-fisioterapia-ana-whatsapp",
   "titulo": "Fresneda Fisioterapia (Siero): Ana agenda citas y recordatorios por WhatsApp",
   "resumen": "Clínica de La Fresneda (Siero, Asturias) con 5 fisioterapeutas usa Ana (asistente IA BCL) en WhatsApp Business + OpenAI + Google Calendar: reserva/cambia/anula citas, recordatorios, fichas de alta y uso interno por los fisios; servidor en la UE.",
-  "resultado": "21-24 sep 2026: 57 personas atendidas, 39 citas reservadas (18 por pacientes / 21 por el equipo), 6 anulaciones, 115 recordatorios, 14 derivaciones a secretaría, 24 altas de ficha; mediana ~43 s de respuesta; 4 semanas del contrato a pacientes (según BCL IA).",
-  "resultadoNota": "El desglose anterior corresponde a los primeros cuatro días. En la fuente consultada el 30/11/2026, BCL IA añade más de 170 citas dadas o cambiadas entre el 13 de octubre y el 11 de noviembre. Son periodos y operaciones distintos; no deben sumarse ni interpretarse como pacientes nuevos.",
+  "resultado": "En sus primeros cuatro días con pacientes (desde el 21 sep 2026): 57 pacientes atendidos, 39 citas reservadas y 115 recordatorios; mediana de unos 43 s de respuesta; 4 semanas del contrato a la atención a pacientes (según BCL IA).",
+  "resultadoNota": "BCL IA añade más de 170 citas dadas o cambiadas entre el 13 de octubre y el 11 de noviembre. Fuente releída el 24/12/2026: retiramos el desglose de anulaciones, derivaciones, altas y quién reservó cada cita, porque ya no aparece en ella. Son periodos y operaciones distintos; no deben sumarse ni interpretarse como pacientes nuevos.",
   "sector": "salud",
   "tarea": "atencion-cliente",
   "herramienta": "Ana (BCL IA) + WhatsApp Business + OpenAI + Google Calendar / Sheets / Drive",
@@ -252,7 +252,7 @@
   "esParaTi": "Para una clínica que gestiona citas por WhatsApp y necesita coordinar los mensajes de pacientes y del equipo con su agenda. La fuente describe derivación a personas y confirmación antes de escribir en agenda o ficha.",
   "primerPaso": "Prueba propuesta por CasosAgentes: prepara diez mensajes ficticios en un calendario de prueba: pedir cita, cambiarla, cancelarla, preguntar un precio y plantear una duda que deba pasar a una persona. Comprueba que respeta los huecos y pide confirmación antes de modificar la agenda. Registra cada error antes de atender a pacientes reales.",
   "descripcionSeo": "Fresneda Fisioterapia usa Ana para citas y recordatorios por WhatsApp. Actividad publicada por BCL IA, límites del dato y prueba con agenda ficticia.",
-  "revisado": "2026-11-30"
+  "revisado": "2026-12-24"
  },
  {
   "slug": "de-la-tejera-abogados-chatbot-onboarding",
@@ -605,7 +605,7 @@
   "titulo": "Clínica Domènech (Barcelona) automatiza confirmaciones, reseñas y recalls por WhatsApp",
   "resumen": "Clínica dental de 7 gabinetes y ~150 pacientes diarios. Con Kokuai pasó de confirmar a mano por WhatsApp a recordatorios automáticos, encuestas que generan reseñas y un asistente de IA que gestiona recalls y agenda citas.",
   "resultado": "~40 reseñas de 5 estrellas al mes en Google y 90% de citas confirmadas automáticamente.",
-  "resultadoNota": "Cifras del proveedor; testimonio de Alicia Sanchís Aguado (coordinación). El 90 % de citas confirmadas figura en el listado de testimonios de Kokuai. Ubicación de los centros pendiente de verificar con el proveedor: retirado el dato anterior por no poder confirmarse en una fuente del propio negocio.",
+  "resultadoNota": "Cifras del proveedor; testimonio de Alicia Sanchís Aguado (coordinación). El 90 % de citas confirmadas figura en el listado de testimonios de Kokuai. La ficha del caso en Kokuai sitúa la clínica en Barcelona, con 2 centros (Tuset y Travesera); su listado de testimonios indica Valencia. Seguimos la ficha del caso, sin confirmación localizada del propio negocio.",
   "sector": "salud",
   "tarea": "atencion-cliente",
   "herramienta": "Kokuai (WhatsApp + asistente IA)",
@@ -629,7 +629,7 @@
    }
   ],
   "descripcionSeo": "Clínica dental Domènech, 7 gabinetes y ~150 pacientes al día: con Kokuai pasó de confirmar citas a mano por WhatsApp a recordatorios y recalls automáticos.",
-  "revisado": "2026-12-14"
+  "revisado": "2026-12-24"
  },
  {
   "slug": "clinica-dental-establiments-palma-kokuai",
