@@ -28,7 +28,6 @@ const jsonld = [{"@context":"https://schema.org","@type":"WebSite","name":SITE.n
 {PROBLEMAS.map(p=><article class="card"><span class="src">{p.sector}</span><h3><a href={u(p.href)}>{p.titulo}</a></h3><p>{p.texto}</p></article>)}
 </div>
 <p>También: <a href={u('/casos/yolanda-blanco-artesana-caceres-chatgpt-albaranes-stock/')}>pasar albaranes a hojas de cálculo</a> · <a href={u('/guias/comercio/')}>guía de IA en tiendas y comercio</a> · <a href={u('/guias/salud/')}>guía de IA en clínicas y salud</a>.</p>
-<p><strong>¿Tienes un restaurante?</strong> <a href={u('/kits/restaurantes-reservas-fuera-de-horario/')}>Estima con tus números lo que se queda sin atender y pide el kit gratuito</a>.</p>
 </section>
 <div class="strip"><span class="dot" aria-hidden="true"></span><strong>{nUlt} {nUlt===1?'caso nuevo':'casos nuevos'}</strong><span class="stats">en los últimos 7 días</span><a href={u("/nuevos")} style="margin-left:auto">Ver los nuevos →</a></div>
 <Buscador orden={orden} nRes={nRes} />
