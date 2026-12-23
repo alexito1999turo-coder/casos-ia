@@ -6,24 +6,36 @@ const nRes=casos.filter(c=>c.resultado&&!c.patrocinado&&c.fuenteTipo!=="proveedo
 const ult = orden[0].publicado; const nUlt = casos.filter(c=>(Date.now()-Date.parse(c.publicado)) < 7*864e5).length; // mismo criterio que la etiqueta «Nuevo» de Card.astro
 const fmt = d => new Date(d).toLocaleDateString('es-ES',{weekday:'short',day:'numeric',month:'short'});
 const HOME_DESC = 'El directorio de casos reales de IA en pymes y autónomos de España, con nombre y fuente: qué hicieron, el resultado y el prompt para copiarlo.';
+// Tarjetas de «¿Qué quieres resolver?»: páginas de problema y, si aún no hay página, un caso publicado.
+const PROBLEMAS = [
+  { sector:'Restaurantes', titulo:'Coger reservas por teléfono en pleno servicio', texto:'Cómo lo hacen Grupo Ceviche, Puerto Noble o La Victoria.', href:'/problemas/reservas-restaurante-telefono-ia/' },
+  { sector:'Clínicas', titulo:'Reducir ausencias a citas', texto:'Confirmaciones y recordatorios por WhatsApp en cuatro clínicas.', href:'/problemas/reducir-no-shows-clinicas-whatsapp/' },
+  { sector:'Tiendas online', titulo:'Escribir las fichas de producto', texto:'De Yo pongo el hielo a Adrihosan, con miles de referencias.', href:'/problemas/descripciones-de-producto-con-ia-tienda-online/' },
+  { sector:'Administración', titulo:'Archivar facturas y preparar pedidos', texto:'El caso Hatillo, contado por su consultor: el dueño revisa antes de enviar.', href:'/casos/hatillo-madrid-empleado-ia-facturas/' },
+  { sector:'Restaurantes, salud y belleza', titulo:'Dar cita cuando está cerrado', texto:'Reservas por teléfono, WhatsApp o chat web fuera de horario.', href:'/problemas/citas-y-reservas-fuera-de-horario-con-ia/' },
+  { sector:'Hoteles y hostales', titulo:'Atender a huéspedes con la recepción cerrada', texto:'Beddy Hostels, Hotel Torre del Marqués y otros negocios.', href:'/problemas/recepcion-24-horas-hotel-pequeno-ia/' },
+];
 const jsonld = [{"@context":"https://schema.org","@type":"WebSite","name":SITE.nombre,"url":SITE.url+'/',"inLanguage":"es-ES","description":HOME_DESC},{"@context":"https://schema.org","@type":"ItemList","itemListElement":orden.map((c,i)=>({"@type":"ListItem","position":i+1,"url":`${SITE.url}/casos/${c.slug}/`,"name":c.titulo}))}];
 ---
 <Base jsonld={jsonld} description={HOME_DESC}>
 <section class="hero"><span class="eyebrow">Directorio · España · Actualizado {fmt(ult)}</span><h1>Lo que autónomos y pymes en España <em>ya hacen</em> con agentes de IA</h1>
-<p class="claim"><strong>El directorio de casos reales de pymes y autónomos de España, con nombre y fuente, y ciudad cuando la fuente la da.</strong> Sin casos anónimos y sin tutoriales.</p>
-<p>Cada caso trae el resultado tal como lo publica la fuente, un prompt para copiar y notas para España (Hacienda, Verifactu, WhatsApp Business, Idealista). <strong>Copia la idea.</strong></p>
-<p class="stats">{casos.length} casos · Fuentes: blogs, prensa, LinkedIn y X en español · <a href={u("/feed.xml")}>RSS</a></p>
-<div class="ctas"><a class="btn" href={u("/newsletter")}>Recibe los casos nuevos</a><a class="btn ghost" href={u("/enviar-caso")}>Enviar un caso</a></div></section>
-<div class="strip"><span class="dot" aria-hidden="true"></span><strong>{nUlt} {nUlt===1?'caso nuevo':'casos nuevos'}</strong><span class="stats">en los últimos 7 días</span><a href={u("/nuevos")} style="margin-left:auto">Ver los nuevos →</a></div>
-<section aria-labelledby="por-tarea">
-<h2 id="por-tarea">Empieza por una tarea de tu negocio</h2>
-<p>Compara el caso con tu forma de trabajar y consulta su fuente antes de probar la idea.</p>
-<ul>
-<li><a href={u('/casos/yolanda-blanco-artesana-caceres-chatgpt-albaranes-stock/')}>Pasar albaranes a hojas de cálculo y organizar el stock</a>: el caso de una artesana de Cáceres, documentado por Espacios Digitalex.</li>
-<li><a href={u('/casos/hatillo-madrid-empleado-ia-facturas/')}>Archivar facturas y preparar pedidos a proveedores</a>: el caso Hatillo, publicado por su consultor, con revisión del dueño antes de enviar los mensajes.</li>
-<li><a href={u('/casos/fresneda-fisioterapia-ana-whatsapp/')}>Gestionar citas por WhatsApp en una clínica</a>: el caso de La Fresneda, con uso por pacientes y por el equipo.</li>
-</ul>
-<p>Para comparar varias soluciones: <a href={u('/guias/comercio/')}>IA en tiendas y comercio</a> · <a href={u('/guias/salud/')}>IA en clínicas y salud</a>.</p>
+<p class="claim"><strong>{casos.length} casos reales, con nombre y fuente.</strong> Busca el problema de tu negocio, mira cómo lo resolvió otro y adapta el prompt de ejemplo.</p>
+<p class="stats">Resultados tal como los publica cada fuente, que a veces es el propio proveedor, y notas para España (Hacienda, Verifactu, WhatsApp Business) · <a href={u("/metodologia")}>Cómo los elegimos</a> · <a href={u("/feed.xml")}>RSS</a></p>
+<div class="ctas"><a class="btn btn-caso" href="#que-resolver">Encuentra un caso para tu negocio</a><a class="btn ghost" href={u("/newsletter")}>Recibe los casos nuevos</a></div></section>
+<section aria-labelledby="que-resolver">
+<h2 id="que-resolver">¿Qué quieres resolver?</h2>
+<div class="grid">
+{PROBLEMAS.map(p=><article class="card"><span class="src">{p.sector}</span><h3><a href={u(p.href)}>{p.titulo}</a></h3><p>{p.texto}</p></article>)}
+</div>
+<p>También: <a href={u('/casos/yolanda-blanco-artesana-caceres-chatgpt-albaranes-stock/')}>pasar albaranes a hojas de cálculo</a> · <a href={u('/guias/comercio/')}>guía de IA en tiendas y comercio</a> · <a href={u('/guias/salud/')}>guía de IA en clínicas y salud</a>.</p>
+<p><strong>¿Tienes un restaurante?</strong> <a href={u('/kits/restaurantes-reservas-fuera-de-horario/')}>Estima con tus números lo que se queda sin atender y pide el kit gratuito</a>.</p>
 </section>
+<div class="strip"><span class="dot" aria-hidden="true"></span><strong>{nUlt} {nUlt===1?'caso nuevo':'casos nuevos'}</strong><span class="stats">en los últimos 7 días</span><a href={u("/nuevos")} style="margin-left:auto">Ver los nuevos →</a></div>
 <Buscador orden={orden} nRes={nRes} />
 </Base>
+<style>
+/* CTA principal de la portada: mismo color que el resto de CTA de la web (Base.astro) */
+.btn-caso{background:var(--cta);color:var(--cta-fg);border-color:var(--cta)}
+.btn-caso:hover{background:var(--cta-h);border-color:var(--cta-h)}
+#que-resolver{scroll-margin-top:76px}
+</style>
