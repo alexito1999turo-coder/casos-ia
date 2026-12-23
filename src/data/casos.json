@@ -47,7 +47,7 @@
   "slug": "grupo-ceviche-agente-voz-reservas-thefork",
   "titulo": "Grupo Ceviche deja de cortar el servicio para coger el teléfono: agente de voz conectado a TheFork",
   "resumen": "Grupo de 7 marcas de cocina peruana en España sustituyó el call center externo por un agente de voz que lee y escribe disponibilidad directamente en TheFork.",
-  "resultado": "312.000 € recuperados según el proveedor (cifra del titular; el desglose está en el informe descargable).",
+  "resultado": "15.071 llamadas atendidas, 312.060 € de valor estimado y 344,48 horas de teléfono ahorradas, según Bookline (fuente actualizada el 15-12-2026; valor estimado por el proveedor, no ventas demostradas).",
   "sector": "hosteleria",
   "tarea": "atencion-cliente",
   "herramienta": "Bookline + TheFork",
@@ -56,7 +56,7 @@
   "fuente": "Bookline (proveedor)",
   "fuenteUrl": "https://bookline.ai/casos-de-exito/grupo-ceviche",
   "fuenteTipo": "proveedor",
-  "fecha": "2025",
+  "fecha": "2026-12-15",
   "ciudad": "Barcelona",
   "publicado": "2026-10-15",
   "herramientas": [
@@ -99,7 +99,8 @@
     "nombre": "eInforma: CHOLITO LINDO SL (23 empleados, 2025)",
     "url": "https://www.einforma.com/informacion-empresa/cholito-lindo"
    }
-  ]
+  ],
+  "revisado": "2026-12-23"
  },
  {
   "slug": "froufrou-marbella-ia-reservas-telefono",

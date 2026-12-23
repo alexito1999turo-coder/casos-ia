@@ -36,7 +36,7 @@ const jsonld = [
 <h2>Primero, un caso real (sin dejar tu email)</h2>
 <div class="kit-card">
 <p><strong>La taberna La Victoria</strong> (Rincón de la Victoria, Málaga) puso un asistente que atiende reservas por teléfono y chat web también con el restaurante cerrado.</p>
-<p><span class="num">156 de 270</span> reservas gestionadas se produjeron con el restaurante cerrado —aproximadamente un 58 %, cálculo derivado de las cifras publicadas por <strong>BluchIA</strong>, su proveedor—.</p>
+<p><span class="num">156 de 270</span> reservas gestionadas se produjeron con el restaurante cerrado en 6 semanas (28 jul–11 sep 2026) —aproximadamente un 58 %, cálculo derivado de las cifras publicadas por <strong>BluchIA</strong>, su proveedor—.</p>
 <p><strong>Cautela:</strong> son reservas gestionadas, no ventas adicionales demostradas; sin línea base de llamadas perdidas no se puede afirmar cuánto es ingreso nuevo. <a href={u('/casos/taberna-la-victoria-rincon-de-la-victoria-bluchia-reservas/')}>Ficha completa del caso →</a></p>
 </div>
 <p>En el kit van también <a href={u('/casos/froufrou-marbella-ia-reservas-telefono/')}>FrouFrou</a> (desvío a la IA tras 15 segundos sin respuesta en pleno servicio; 468 reservas y 18 % fuera de horario, según Solwees) y <a href={u('/casos/puerto-noble-madrid-agente-ia-telefono-whatsapp-reservas/')}>Puerto Noble</a> (tres restaurantes en Madrid; más de 240 reservas hechas por la IA en 9 semanas, según NeoAttack, con su discrepancia de llamadas escrita tal cual).</p>
@@ -44,12 +44,12 @@ const jsonld = [
 <h2>Estima tu volumen antes de pedir nada</h2>
 <p>Con una semana típica. El resultado es una <strong>estimación de ventas brutas potenciales</strong> bajo tus supuestos: no es beneficio, ni ahorro, ni dinero recuperado. Si no sabes cuántos contactos pierdes, no inventes el dato: mide dos semanas y vuelve.</p>
 <div class="est">
-<label>Contactos de reserva que no atendéis a tiempo por semana<input type="number" id="est-contactos" min="0" value="20"></label>
-<label>% que habría acabado en reserva<input type="number" id="est-pct-reserva" min="0" max="100" value="50"></label>
-<label>Ticket medio por reserva (€)<input type="number" id="est-ticket" min="0" value="60"></label>
-<label>% que podría atenderse con disponibilidad y respuesta a tiempo<input type="number" id="est-pct-rec" min="0" max="100" value="50"></label>
+<label>Contactos de reserva que no atendéis a tiempo por semana<input type="number" id="est-contactos" min="0" value="" placeholder="ej.: 20"></label>
+<label>% que habría acabado en reserva<input type="number" id="est-pct-reserva" min="0" max="100" value="" placeholder="ej.: 50"></label>
+<label>Ticket medio por reserva (€)<input type="number" id="est-ticket" min="0" value="" placeholder="ej.: 60"></label>
+<label>% que podría atenderse con disponibilidad y respuesta a tiempo<input type="number" id="est-pct-rec" min="0" max="100" value="" placeholder="ej.: 50"></label>
 </div>
-<div class="est-out" role="status" aria-live="polite"><strong id="est-resultado">≈ 1.300 €/mes</strong> de ventas brutas potenciales estimadas con esos supuestos. Antes de interpretar: ¿tienes mesas libres en esas franjas?, ¿era reserva o solo consulta?, ¿habría reservado por otro canal?, ¿qué coste total tendría la solución frente al margen de esas reservas? Si el resultado sale bajo, también es una conclusión útil: quizá tu prioridad no sea automatizar reservas.</div>
+<div class="est-out" role="status" aria-live="polite"><strong id="est-resultado">Introduce tus números</strong> <span id="est-texto">y aquí verás la estimación de ventas brutas potenciales con tus supuestos; los ejemplos de cada campo son solo eso, ejemplos, no una cifra de tu restaurante.</span> Antes de interpretar: ¿tienes mesas libres en esas franjas?, ¿era reserva o solo consulta?, ¿habría reservado por otro canal?, ¿qué coste total tendría la solución frente al margen de esas reservas? Si el resultado sale bajo, también es una conclusión útil: quizá tu prioridad no sea automatizar reservas.</div>
 
 <h2>Qué contiene el kit (PDF, 8 páginas)</h2>
 <div class="kit-grid">
@@ -84,9 +84,11 @@ const jsonld = [
 
 <script is:inline>
 const fmt=n=>'≈ '+Math.round(n).toLocaleString('es-ES')+' €/mes';
-const calc=()=>{const v=id=>Math.max(0,parseFloat(document.getElementById(id).value)||0);
+const calc=()=>{const ids=['est-contactos','est-pct-reserva','est-ticket','est-pct-rec'];const out=document.getElementById('est-resultado'),txt=document.getElementById('est-texto');
+if(ids.some(id=>document.getElementById(id).value==='')){out.textContent='Introduce tus números';txt.textContent='y aquí verás la estimación de ventas brutas potenciales con tus supuestos; los ejemplos de cada campo son solo eso, ejemplos, no una cifra de tu restaurante.';return}
+const v=id=>Math.max(0,parseFloat(document.getElementById(id).value)||0);
 const r=v('est-contactos')*4.33*(Math.min(100,v('est-pct-reserva'))/100)*v('est-ticket')*(Math.min(100,v('est-pct-rec'))/100);
-document.getElementById('est-resultado').textContent=fmt(r)};
+out.textContent=fmt(r);txt.textContent='de ventas brutas potenciales estimadas con esos supuestos.'};
 ['est-contactos','est-pct-reserva','est-ticket','est-pct-rec'].forEach(id=>document.getElementById(id).addEventListener('input',calc));calc();
 document.querySelectorAll('form[data-kit]').forEach(f=>f.addEventListener('submit',async e=>{e.preventDefault();
 const m=f.querySelector('.kitmsg'),b=f.querySelector('button');if(f.website.value)return;b.disabled=true;m.textContent='Enviando…';
