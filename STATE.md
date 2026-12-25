@@ -292,3 +292,7 @@ Actualizado: 2026-11-01 (Claude)
 - **Outreach de backlinks**: revisados los hilos de los proveedores ya contactados (Kokuai, Healthmate, Solwees, Bookline, ClaudIA Tech, Auttomai, Nievas Consulting, MD Marketing) de los últimos 7 días — sin respuestas nuevas.
 - **Outreach semanal a gremios**: hoy es viernes, no toca (es los lunes).
 - **SEO/Search Console**: hoy es viernes, no toca (es los lunes); se omite.
+
+- 2026-12-25 (ChatGPT, encargo explícito de Alex): en curso, rama `codex/casosagentes-studio`. Prototipo de fábrica de reels, aislado de Astro, sin publicar ni desplegar. Datos del directorio como fuente; revisión editorial antes de distribución.
+
+- 2026-12-25 (ChatGPT): prototipo preparado en `studio/` (generador de 3 composiciones HTML, manifiestos y captions; datos de casos sin modificar). Tres MP4 de muestra exportados por vía alternativa FFmpeg, 720×1280 H.264, 24 fps, 20/19/19 s; no equivalen a renders de HyperFrames. Bloqueos: acceso npm DNS y Node 22.16 inferior al mínimo 22.19; no se ejecutaron generador en el repo, lint/check/render de HyperFrames, build Astro ni check-links. Pendiente prueba integral, revisión de fuentes originales, voz, animación y mascota oficial. Sin merge, despliegue, publicaciones ni gastos.
