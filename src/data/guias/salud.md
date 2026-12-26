@@ -2,7 +2,7 @@
 titulo: "IA en salud: fisioterapia y clínicas dentales"
 descripcion: "Guía basada en los casos de clínicas, centros de fisioterapia y consultas dentales del directorio."
 sector: salud
-actualizado: "2026-12-13"
+actualizado: "2026-12-26"
 borrador: false
 ---
 
@@ -18,10 +18,12 @@ Si tu problema concreto son las ausencias sin avisar, hemos reunido los casos qu
 
 Si tu problema concreto es la cita que llega con la clínica cerrada o el equipo ocupado, hemos reunido los casos en [citas y reservas fuera de horario con IA](/problemas/citas-y-reservas-fuera-de-horario-con-ia/).
 
+La [Clínica Leonor Guerrero](/casos/clinica-leonor-guerrero-murcia-asistente-maria-citas/) (Murcia), que atiende presencialmente solo de lunes a viernes de 16:00 a 20:00, deja a «María» —una asistente de IA en el chat de la web, WhatsApp y correo— consultar huecos libres y ayudar a reservar la cita fuera de ese horario; la propia clínica aclara que María no da consejo médico y pasa la conversación a una persona cuando hace falta.
+
 ## Atención por chat en la web
 
 [Séneca Fisioterapia](/casos/seneca-fisioterapia-langreo-chat-blanca/) (Langreo, Asturias) atiende por chat en su web a cualquier hora con «Blanca», una asistente de IA que orienta sobre fisioterapia, rehabilitación y pilates.
 
 ## Cómo leer estos ejemplos
 
-La mayoría de estas cifras —las horas liberadas de Miravé, las reseñas y el porcentaje de confirmaciones de Domènech, o la bajada de ausencias de Establiments— proceden de los propios proveedores (Kokuai, HealthMate, BCL IA), no de una medición independiente; cada ficha lo indica. Varios testimonios de HealthMate no dan ninguna cifra, solo describen qué cambió en el día a día. Son experiencias concretas de cada clínica, con su propio equipo y volumen de pacientes: no garantizan el mismo resultado en otra consulta.
+La mayoría de estas cifras —las horas liberadas de Miravé, las reseñas y el porcentaje de confirmaciones de Domènech, o la bajada de ausencias de Establiments— proceden de los propios proveedores (Kokuai, HealthMate, BCL IA), no de una medición independiente; cada ficha lo indica. Varios testimonios de HealthMate no dan ninguna cifra, solo describen qué cambió en el día a día; tampoco la Clínica Leonor Guerrero, que no publica cuántas citas gestiona María. Son experiencias concretas de cada clínica, con su propio equipo y volumen de pacientes: no garantizan el mismo resultado en otra consulta.
