@@ -316,3 +316,4 @@ Actualizado: 2026-11-01 (Claude)
 - **En curso (Claude, chat de los reels)**: mejorar 5 páginas de restaurantes hasta el 15/01. Revisión a finales de febrero: si Google no tiene al menos 3 de las 5, se deja de dedicar tiempo a Google.
 - Prueba: `node --test scripts/indexables.test.mjs` después de compilar.
 - Los casos se editan también desde la oficina de contenido de Alex; los cambios llegan aquí como commits a `main`.
+- **Hecho el 29/12**: `/problemas/reservas-restaurante-telefono-ia/` compara los cinco restaurantes en reservas por semana, con cálculos propios y sus límites, y las fichas de Grupo Ceviche y FrouFrou llevan nota, para quién encaja y primer paso, con la fuente revisada ese día. **Faltan**: dato o frase de Puerto Noble y La Victoria (los pide Alex) y los resultados de las 12 llamadas de prueba (las hace Alex antes del 13/01).

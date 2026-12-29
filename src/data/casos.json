@@ -100,7 +100,10 @@
     "url": "https://www.einforma.com/informacion-empresa/cholito-lindo"
    }
   ],
-  "revisado": "2026-12-23"
+  "revisado": "2026-12-29",
+  "resultadoNota": "Bookline no dice en cuánto tiempo se atendieron esas llamadas, así que no se puede saber cuántas son por semana ni compararlas con otro restaurante. Con sus propias cifras salen unos 21 € de valor estimado por llamada, acabe o no en reserva, y 1 minuto y 22 segundos de media por llamada (cálculo de CasosAgentes). El 54,5 % llama para reservar, el 40,4 % para hablar con el restaurante y el 5,1 % para pedidos a domicilio. La hora con más llamadas son las 12:00, no la del servicio.",
+  "esParaTi": "Grupos con varios locales que ya usan TheFork y reciben muchas llamadas. Para un solo restaurante, estas cifras no sirven de referencia.",
+  "primerPaso": "Apunta durante dos semanas a qué hora suena el teléfono. Si, como aquí, el pico es a las 12:00, quizá baste con que alguien lo atienda mientras se monta la sala."
  },
  {
   "slug": "froufrou-marbella-ia-reservas-telefono",
@@ -121,7 +124,11 @@
   "herramientas": [
    "solwees"
   ],
-  "tituloSeo": "FrouFrou (Marbella): la IA atiende el teléfono de reservas"
+  "tituloSeo": "FrouFrou (Marbella): la IA atiende el teléfono de reservas",
+  "resultadoNota": "Son datos del proveedor hasta el 3 de octubre de 2026: unas 18 reservas por semana, de las que unas 3 entraron fuera de horario (cálculo de CasosAgentes). Solwees habla también de más de 76.000 € gestionados, con un ticket medio de 163 € y promedios en las reservas sin precio registrado. Llama «ingreso recuperado puro» a las de fuera de horario, pero no dice cuántos de esos clientes habrían vuelto a llamar.",
+  "esParaTi": "Restaurantes que quieren seguir cogiendo ellos el teléfono y solo buscan un respaldo para cuando no pueden.",
+  "primerPaso": "Pide en tu centralita un desvío a los 15 segundos hacia un móvil del equipo. Si con eso ya no pierdes llamadas, no necesitas una IA.",
+  "revisado": "2026-12-29"
  },
  {
   "slug": "clinicas-mirave-confirmaciones-whatsapp",
