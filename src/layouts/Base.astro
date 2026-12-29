@@ -1,10 +1,14 @@
 ---
 import { SITE , u, ORIGIN } from '../data/meta.js';
 import { recorta } from '../data/meta.js';
+import { esIndexable } from '../data/indexables.mjs';
 import Ticker from '../components/Ticker.astro';
 // Variante de tema por defecto: 'tinta' (recomendada) o 'niebla'. Cambiar este token cambia todo el sitio.
 const TEMA = 'tinta';
-const { title, rawTitle, description = SITE.desc, jsonld, robots = 'index,follow', ogType = 'website', published, crumbs } = Astro.props;
+const { title, rawTitle, description = SITE.desc, jsonld, robots: robotsPedido = 'index,follow', ogType = 'website', published, crumbs } = Astro.props;
+// Solo se ofrecen a Google las páginas de src/data/indexables.mjs
+const ruta = Astro.url.pathname.slice(import.meta.env.BASE_URL.replace(/\/$/, '').length) || '/';
+const robots = robotsPedido.startsWith('index') && !esIndexable(ruta) ? 'noindex,follow' : robotsPedido;
 let canonical = new URL(Astro.url.pathname, ORIGIN).href; if (!canonical.endsWith('/')) canonical += '/';
 const full = rawTitle ?? (title ? (`${title} | ${SITE.nombre}`.length <= 60 ? `${title} | ${SITE.nombre}` : title) : `${SITE.nombre} · Casos reales de IA para pymes`);
 const desc = recorta(description, 155);

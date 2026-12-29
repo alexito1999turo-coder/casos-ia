@@ -307,3 +307,12 @@ Actualizado: 2026-11-01 (Claude)
 - **Outreach de backlinks**: búsqueda en Gmail de respuestas de los proveedores ya contactados (Kokuai, Healthmate, Solwees, Bookline, ClaudIA Tech, Auttomai, Nievas Consulting, MD Marketing, Awakate) en los últimos 14 días — sin resultados, ninguna respuesta nueva.
 - **Outreach semanal a gremios**: hoy es domingo, no toca (es los lunes).
 - **SEO/Search Console**: hoy es domingo, no toca (es los lunes); se omite.
+
+## 2026-12-29 · Concentrar la web en 20 páginas (Claude, con el sí de Alex en el chat de los reels)
+- **Decisión de Alex**: ofrecer a Google solo la portada, 20 páginas elegidas y las de confianza. Responde a la pregunta «¿Concentramos la web en 20 páginas fuertes?» de la Oficina general: **ya está hecha, no repetir**.
+- **Cómo**: `src/data/indexables.mjs` (lista única). `Base.astro` pone `noindex,follow` en el resto y `astro.config.mjs` las saca del sitemap: quedan 29 URLs. No se borra ni se redirige nada. Para deshacerlo, `SOLO_ELEGIDAS = false`.
+- **Las 20 las ha elegido Claude en esa conversación** (la lista anterior de la conversación del proyecto no estaba en el repo): 6 fichas o páginas de restaurantes y su kit, las 5 páginas de problemas, los casos que las sostienen, las guías de salud y comercio, y las dos fichas que Google ya tenía (Puyol Abogados y B1-B2 Academy).
+- **Casos nuevos**: nacen fuera de Google. Se añaden a `ELEGIDAS` solo si traen dato propio del negocio, prueba propia o prensa. Alex ha frenado los casos por volumen.
+- **En curso (Claude, chat de los reels)**: mejorar 5 páginas de restaurantes hasta el 15/01. Revisión a finales de febrero: si Google no tiene al menos 3 de las 5, se deja de dedicar tiempo a Google.
+- Prueba: `node --test scripts/indexables.test.mjs` después de compilar.
+- Los casos se editan también desde la oficina de contenido de Alex; los cambios llegan aquí como commits a `main`.
