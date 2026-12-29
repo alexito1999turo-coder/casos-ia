@@ -2,7 +2,7 @@
 titulo: "IA en salud: fisioterapia y clínicas dentales"
 descripcion: "Guía basada en los casos de clínicas, centros de fisioterapia y consultas dentales del directorio."
 sector: salud
-actualizado: "2026-12-13"
+actualizado: "2026-12-29"
 borrador: false
 ---
 
@@ -22,6 +22,8 @@ Si tu problema concreto es la cita que llega con la clínica cerrada o el equipo
 
 [Séneca Fisioterapia](/casos/seneca-fisioterapia-langreo-chat-blanca/) (Langreo, Asturias) atiende por chat en su web a cualquier hora con «Blanca», una asistente de IA que orienta sobre fisioterapia, rehabilitación y pilates.
 
+La [Clínica Leonor Guerrero](/casos/clinica-leonor-guerrero-murcia-asistente-maria-citas/) (Murcia) utiliza a «María», una asistente de IA que atiende consultas administrativas por el chat de la web, WhatsApp y correo electrónico. María consulta los huecos disponibles y ayuda a reservar cita. Según la clínica, no ofrece consejo médico y pasa la conversación a una persona cuando hace falta o si la paciente lo pide.
+
 ## Cómo leer estos ejemplos
 
-La mayoría de estas cifras —las horas liberadas de Miravé, las reseñas y el porcentaje de confirmaciones de Domènech, o la bajada de ausencias de Establiments— proceden de los propios proveedores (Kokuai, HealthMate, BCL IA), no de una medición independiente; cada ficha lo indica. Varios testimonios de HealthMate no dan ninguna cifra, solo describen qué cambió en el día a día. Son experiencias concretas de cada clínica, con su propio equipo y volumen de pacientes: no garantizan el mismo resultado en otra consulta.
+La mayoría de estas cifras —las horas liberadas de Miravé, las reseñas y el porcentaje de confirmaciones de Domènech, o la bajada de ausencias de Establiments— proceden de los propios proveedores (Kokuai, HealthMate, BCL IA), no de una medición independiente; cada ficha lo indica. Varios testimonios de HealthMate no dan ninguna cifra, solo describen qué cambió en el día a día; tampoco la Clínica Leonor Guerrero, que no publica cuántas citas gestiona María. Son experiencias concretas de cada clínica, con su propio equipo y volumen de pacientes: no garantizan el mismo resultado en otra consulta.

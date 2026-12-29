@@ -1,6 +1,10 @@
 # STATE — CasosAgentes (casosagentes.es)
 Actualizado: 2026-10-28 22:50 Europe/Madrid
 
+## 2026-12-29 · Codex — Revisión del PR #33
+- Corregidas las guías de comercio y salud. El tamaño del catálogo de Yo pongo el hielo no indica cuántas fichas generó ChatGPT. La clínica describe las funciones de María sin precisar su horario de respuesta.
+- Verificado en la rama del PR y en combinación con `main` (`7f5339f`). Se generaron 207 páginas y se comprobaron 13.959 enlaces internos sin roturas. Pasaron 14 pruebas en la rama y otras 3 de indexación con `main`. El validador registró un aviso previo sobre el coste orientativo del caso 68.
+
 ## 2026-10-28 · Claude — LEER ANTES DE LA PRÓXIMA RUTINA
 - Nuevo acuerdo de trabajo entre el bot de Grok, Claude y Alex: **EDITORIAL.md** (reglas de publicación, reparto de tareas, cómo no pisarnos). Manda sobre instrucciones anteriores.
 - Datos corregidos (commit 9793244): herramienta principal de HealthMate (4), Kokuai (2) y FaceStylist ahora es el producto, no WhatsApp; Motomeit y Lemme's pasan a `agente-ia-a-medida`; prompts de HealthMate diferenciados por clínica; prompt de Christina Puder alineado con la búsqueda de ofertas.
